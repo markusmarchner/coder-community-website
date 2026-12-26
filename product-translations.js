@@ -3,7 +3,6 @@ const productCopy = {
   navProducts: ["Produktökosystem", "Product ecosystem", "Écosystème produit", "Ecosistema de productos"],
   navOverview: ["Alle Apps im Ökosystem", "All ecosystem apps", "Toutes les apps de l’écosystème", "Todas las apps del ecosistema"],
   navDownloads: ["Downloads", "Downloads", "Téléchargements", "Descargas"],
-  footerTools: ["Weitere Tools", "More tools", "Autres outils", "Más herramientas"],
   groupAnalysis: ["Analysieren & annotieren", "Analyse & annotate", "Analyser et annoter", "Analizar y anotar"],
   groupTagging: ["Live taggen", "Tag live", "Coder en direct", "Etiquetar en directo"],
   groupReview: ["Ansehen & präsentieren", "Review & present", "Visualiser et présenter", "Revisar y presentar"],
