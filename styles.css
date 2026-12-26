@@ -2575,3 +2575,75 @@ h3 {
     display: inline;
   }
 }
+
+#planned-platforms {
+  scroll-margin-top: 100px;
+}
+
+.platform-roadmap {
+  margin-top: 24px;
+}
+
+.platform-roadmap h2 {
+  font-size: .9rem;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.platform-roadmap dl,
+.roadmap-app-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+.platform-roadmap dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px 9px;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-size: .88rem;
+}
+
+.platform-roadmap dt {
+  font-weight: 700;
+}
+
+.platform-roadmap dd {
+  margin: 0;
+}
+
+.platform-status {
+  color: var(--muted);
+  font-size: .85rem;
+  font-weight: 650;
+}
+
+.roadmap-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 18px;
+  padding: 16px clamp(14px, 2.2vw, 24px);
+}
+
+.roadmap-row + .roadmap-row {
+  border-top: 1px solid var(--line);
+}
+
+.roadmap-app-links {
+  column-gap: 16px;
+  list-style-type: none;
+  font-size: .92rem;
+}
+
+.roadmap-app-links a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
