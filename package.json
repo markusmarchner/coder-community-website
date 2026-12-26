@@ -2,7 +2,8 @@
   "name": "coder-community-website",
   "private": true,
   "scripts": {
-    "test": "node tests/i18n.test.cjs"
+    "test": "node scripts/sync-layout.cjs --check && node tests/i18n.test.cjs",
+    "sync-layout": "node scripts/sync-layout.cjs"
   },
   "devDependencies": {
     "jsdom": "30.1.3"

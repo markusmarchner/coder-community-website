@@ -14,7 +14,6 @@ const translations = {
     legalAria: "Rechtliches",
     navVideo: "Video",
     navCommunity: "Community Edition",
-    navPerformance: "Coder Performance",
     navMobile: "Coder Mobile App",
     navDownload: "Download",
     navContact: "Contact",
@@ -113,9 +112,9 @@ const translations = {
       "Coder Mobile ist jetzt im App Store verfügbar.",
     mobileDownloadButton: "App Store öffnen",
     downloadEyebrow: "Mac App Store",
-    downloadTitle: "Coder Performance Analysis kaufen",
+    downloadTitle: "Coder Performance Analytics kaufen",
     downloadText:
-      "Coder Performance Analysis wird über den Mac App Store vertrieben. Die App wird als Einmalkauf angeboten, ohne Abo und ohne laufende Lizenzgebühren.",
+      "Coder Performance Analytics wird über den Mac App Store vertrieben. Die App wird als Einmalkauf angeboten, ohne Abo und ohne laufende Lizenzgebühren.",
     downloadCompatibility:
       "Updates innerhalb der gekauften Version sind kostenfrei enthalten. Der finale App-Store-Link wird hier hinterlegt, sobald die Produktseite verfügbar ist.",
     downloadButton: "Im Mac App Store öffnen",
@@ -148,7 +147,6 @@ const translations = {
     legalAria: "Legal links",
     navVideo: "Video",
     navCommunity: "Community Edition",
-    navPerformance: "Coder Performance",
     navMobile: "Coder Mobile App",
     navDownload: "Download",
     navContact: "Contact",
@@ -247,9 +245,9 @@ const translations = {
       "Coder Mobile is now available on the App Store.",
     mobileDownloadButton: "Open App Store",
     downloadEyebrow: "Mac App Store",
-    downloadTitle: "Buy Coder Performance Analysis",
+    downloadTitle: "Buy Coder Performance Analytics",
     downloadText:
-      "Coder Performance Analysis is distributed through the Mac App Store. The app is offered as a one-time purchase, with no subscription and no recurring license fees.",
+      "Coder Performance Analytics is distributed through the Mac App Store. The app is offered as a one-time purchase, with no subscription and no recurring license fees.",
     downloadCompatibility:
       "Updates within the purchased version are included free of charge. The final App Store link will be added here once the product page is available.",
     downloadButton: "Open Mac App Store",
@@ -282,7 +280,6 @@ const translations = {
     legalAria: "Liens juridiques",
     navVideo: "Vidéo",
     navCommunity: "Community Edition",
-    navPerformance: "Coder Performance",
     navMobile: "Coder Mobile App",
     navDownload: "Téléchargement",
     navContact: "Contact",
@@ -381,9 +378,9 @@ const translations = {
       "Coder Mobile est maintenant disponible sur l’App Store.",
     mobileDownloadButton: "Ouvrir l'App Store",
     downloadEyebrow: "Mac App Store",
-    downloadTitle: "Acheter Coder Performance Analysis",
+    downloadTitle: "Acheter Coder Performance Analytics",
     downloadText:
-      "Coder Performance Analysis est distribué via le Mac App Store. L’app est proposée en achat unique, sans abonnement ni frais de licence récurrents.",
+      "Coder Performance Analytics est distribué via le Mac App Store. L’app est proposée en achat unique, sans abonnement ni frais de licence récurrents.",
     downloadCompatibility:
       "Les mises à jour de la version achetée sont incluses gratuitement. Le lien final de l’App Store sera ajouté ici dès que la page produit sera disponible.",
     downloadButton: "Ouvrir le Mac App Store",
@@ -416,7 +413,6 @@ const translations = {
     legalAria: "Enlaces legales",
     navVideo: "Vídeo",
     navCommunity: "Community Edition",
-    navPerformance: "Coder Performance",
     navMobile: "Coder Mobile App",
     navDownload: "Descarga",
     navContact: "Contacto",
@@ -515,9 +511,9 @@ const translations = {
       "Coder Mobile ya está disponible en el App Store.",
     mobileDownloadButton: "Abrir App Store",
     downloadEyebrow: "Mac App Store",
-    downloadTitle: "Comprar Coder Performance Analysis",
+    downloadTitle: "Comprar Coder Performance Analytics",
     downloadText:
-      "Coder Performance Analysis se distribuye a través del Mac App Store. La app se ofrece como compra única, sin suscripción ni costes de licencia recurrentes.",
+      "Coder Performance Analytics se distribuye a través del Mac App Store. La app se ofrece como compra única, sin suscripción ni costes de licencia recurrentes.",
     downloadCompatibility:
       "Las actualizaciones dentro de la versión comprada están incluidas gratis. El enlace final del App Store se añadirá aquí cuando la página del producto esté disponible.",
     downloadButton: "Abrir Mac App Store",
@@ -1062,25 +1058,25 @@ Object.entries(watchTranslations).forEach(([language, values]) => {
 
 const performanceTranslations = {
   de: {
-    performancePageTitle: "Coder Performance",
+    performancePageTitle: "Coder Performance Analytics",
     performanceMetaDescription:
-      "Coder Performance Analysis: Videoanalyse, Projektverwaltung, Highlights, Präsentationen, Exporte und Auswertungen in einem macOS-Workflow.",
-    performanceEyebrow: "Coder Performance",
+      "Coder Performance Analytics: Videoanalyse, Projektverwaltung, Highlights, Präsentationen, Exporte und Auswertungen in einem macOS-Workflow.",
+    performanceEyebrow: "Coder Performance Analytics",
     performanceTitle: "Videoanalyse ohne Abo",
     performanceText:
-      "Coder Performance Analysis bündelt Projektverwaltung, Videoplayer, Tagging, Highlights, Präsentationen, Exporte und Analyseansichten in einem macOS-Workflow. Die App ist bewusst zugänglich für Einsteiger und gleichzeitig belastbar genug für professionelle Analysearbeit.",
+      "Coder Performance Analytics bündelt Projektverwaltung, Videoplayer, Tagging, Highlights, Präsentationen, Exporte und Analyseansichten in einem macOS-Workflow. Die App ist bewusst zugänglich für Einsteiger und gleichzeitig belastbar genug für professionelle Analysearbeit.",
     performancePitchText:
       "Für Trainer, Analysten, Lehrende, Vereine, Akademien und professionelle Umgebungen, die Video, Daten und Kommunikation an einem Ort zusammenführen wollen.",
     performanceTourCta: "Module ansehen",
     performanceDownloadCta: "Preis & Lizenz",
-    performanceHeroAria: "Coder Performance MacBook Pro Mockup",
+    performanceHeroAria: "Coder Performance Analytics MacBook Pro Mockup",
     performanceHeroAlt:
-      "Coder Performance Analysis auf einem MacBook Pro Display mit Videoplayer, Tagging und Timeline",
-    performancePlaceholderHero: "Coder Performance Analysis Preview",
+      "Coder Performance Analytics auf einem MacBook Pro Display mit Videoplayer, Tagging und Timeline",
+    performancePlaceholderHero: "Coder Performance Analytics Preview",
     performanceAudienceEyebrow: "Zielgruppe",
     performanceAudienceTitle: "Für alle, die Analyse praktisch nutzbar machen wollen",
     performanceAudienceText:
-      "Coder Performance Analysis soll nicht nur Spezialisten vorbehalten sein. Die Oberfläche bleibt ruhig und verständlich, während die Werkzeuge genug Tiefe für ambitionierte und professionelle Anwender bieten.",
+      "Coder Performance Analytics soll nicht nur Spezialisten vorbehalten sein. Die Oberfläche bleibt ruhig und verständlich, während die Werkzeuge genug Tiefe für ambitionierte und professionelle Anwender bieten.",
     performanceAudienceCoachTitle: "Trainer & Coaches",
     performanceAudienceCoachText:
       "Spielszenen sammeln, Feedback vorbereiten und Inhalte schnell in Besprechungen einsetzen.",
@@ -1098,9 +1094,9 @@ const performanceTranslations = {
     performanceWorkflowText:
       "Die App führt typische Analysearbeit in einem klaren Ablauf zusammen: Projekte anlegen, Videos importieren, Szenen markieren, Highlights filtern, Präsentationen bauen und Daten exportieren.",
     performancePlaceholderProject:
-      "Coder Performance Projektverwaltung mit gespeicherten Projekten und Projektdateien",
+      "Coder Performance Analytics Projektverwaltung mit gespeicherten Projekten und Projektdateien",
     performancePlaceholderVideo:
-      "Coder Performance Filteransicht zum Finden gespeicherter Szenen",
+      "Coder Performance Analytics Filteransicht zum Finden gespeicherter Szenen",
     performancePlaceholderAnalysis: "Analyse Platzhalter",
     performanceStepOneTitle: "Projekte organisieren",
     performanceStepOneText:
@@ -1136,47 +1132,45 @@ const performanceTranslations = {
     performanceLicenseEyebrow: "Preis & Lizenz",
     performanceLicenseTitle: "Einmal kaufen, dauerhaft nutzen",
     performanceLicenseText:
-      "Coder Performance Analysis wird im App Store für 149 Euro verfügbar sein. Es gibt kein Abo und keine laufenden Lizenzgebühren. Innerhalb der gekauften Version sind alle Updates kostenfrei enthalten. Bezug und reguläre Updates laufen über den App Store.",
+      "Coder Performance Analytics wird im Mac App Store verfügbar sein. Es gibt kein Abo und keine laufenden Lizenzgebühren. Innerhalb der gekauften Version sind alle Updates kostenfrei enthalten. Bezug und reguläre Updates laufen über den App Store.",
     performancePriceLabel: "App Store Preis",
-    performancePriceValue: "149 €",
     performancePriceText: "Einmalzahlung, kein Abo",
     performanceStoreEyebrow: "Mac App Store",
-    performanceStoreTitle: "Coder Performance Analysis kaufen",
+    performanceStoreTitle: "Produktlink",
     performanceStoreText:
       "Die reguläre Version wird über den Mac App Store bereitgestellt. Der finale Produktlink wird hier hinterlegt, sobald die App-Store-Seite verfügbar ist.",
-    performanceStoreAria: "Mac App Store öffnen",
     performanceBundleTitle: "Bundles für Nachwuchsleistungszentren",
     performanceBundleText:
       "Für Nachwuchsleistungszentren und größere Ausbildungsstrukturen kann es außerhalb des App Store individuelle Bundles mit Anpassungen und abweichenden Konditionen geben.",
     performanceCompatEyebrow: "Kompatibilität",
     performanceCompatTitle: "Verbunden mit dem Coder Workflow",
     performanceCompatText:
-      "Coder Performance ist die macOS-Zentrale für Projekte, die aus Coder Mobile, Coder Phone oder anderen Analysequellen kommen.",
+      "Coder Performance Analytics ist die macOS-Zentrale für Projekte, die aus Coder Mobile, Coder Phone oder anderen Analysequellen kommen.",
     performanceCompatOne: "Import und Export von Projekt- und XML-Daten",
     performanceCompatTwo: "Highlights, Präsentationen und Analyseansichten pro Projekt",
     performanceCompatThree: "Vorbereitet für Team-Workflows und wiederkehrende Spielanalysen",
     performanceCompatFour: "Mehrsprachig: Deutsch, Englisch, Spanisch und Französisch",
   },
   en: {
-    performancePageTitle: "Coder Performance",
+    performancePageTitle: "Coder Performance Analytics",
     performanceMetaDescription:
-      "Coder Performance Analysis: video analysis, project management, highlights, presentations, exports, and evaluation in one macOS workflow.",
-    performanceEyebrow: "Coder Performance",
+      "Coder Performance Analytics: video analysis, project management, highlights, presentations, exports, and evaluation in one macOS workflow.",
+    performanceEyebrow: "Coder Performance Analytics",
     performanceTitle: "Video analysis without a subscription",
     performanceText:
-      "Coder Performance Analysis combines project management, video playback, tagging, highlights, presentations, exports, and analysis views in one macOS workflow. The app is intentionally approachable for beginners while remaining robust enough for professional analysis work.",
+      "Coder Performance Analytics combines project management, video playback, tagging, highlights, presentations, exports, and analysis views in one macOS workflow. The app is intentionally approachable for beginners while remaining robust enough for professional analysis work.",
     performancePitchText:
       "For coaches, analysts, educators, clubs, academies, and professional environments that want to bring video, data, and communication together in one place.",
     performanceTourCta: "View modules",
     performanceDownloadCta: "Price & license",
-    performanceHeroAria: "Coder Performance MacBook Pro mockup",
+    performanceHeroAria: "Coder Performance Analytics MacBook Pro mockup",
     performanceHeroAlt:
-      "Coder Performance Analysis on a MacBook Pro display with video player, tagging, and timeline",
-    performancePlaceholderHero: "Coder Performance Analysis Preview",
+      "Coder Performance Analytics on a MacBook Pro display with video player, tagging, and timeline",
+    performancePlaceholderHero: "Coder Performance Analytics Preview",
     performanceAudienceEyebrow: "Audience",
     performanceAudienceTitle: "For everyone who wants to make analysis practical",
     performanceAudienceText:
-      "Coder Performance Analysis is not meant only for specialists. The interface stays calm and understandable, while the tools offer enough depth for ambitious and professional users.",
+      "Coder Performance Analytics is not meant only for specialists. The interface stays calm and understandable, while the tools offer enough depth for ambitious and professional users.",
     performanceAudienceCoachTitle: "Trainers & coaches",
     performanceAudienceCoachText:
       "Collect match scenes, prepare feedback, and use content quickly in meetings.",
@@ -1194,9 +1188,9 @@ const performanceTranslations = {
     performanceWorkflowText:
       "The app brings typical analysis work into a clear flow: create projects, import videos, mark scenes, filter highlights, build presentations, and export data.",
     performancePlaceholderProject:
-      "Coder Performance project management with saved projects and project files",
+      "Coder Performance Analytics project management with saved projects and project files",
     performancePlaceholderVideo:
-      "Coder Performance filter view for finding saved scenes",
+      "Coder Performance Analytics filter view for finding saved scenes",
     performancePlaceholderAnalysis: "Analysis placeholder",
     performanceStepOneTitle: "Organize projects",
     performanceStepOneText:
@@ -1232,47 +1226,45 @@ const performanceTranslations = {
     performanceLicenseEyebrow: "Price & license",
     performanceLicenseTitle: "Buy once, use permanently",
     performanceLicenseText:
-      "Coder Performance Analysis will be available in the App Store for 149 euros. There is no subscription and no recurring license fee. All updates within the purchased version are included free of charge. Distribution and regular updates run through the App Store.",
+      "Coder Performance Analytics will be available on the Mac App Store. There is no subscription and no recurring license fee. All updates within the purchased version are included free of charge. Distribution and regular updates run through the App Store.",
     performancePriceLabel: "App Store price",
-    performancePriceValue: "149 €",
     performancePriceText: "One-time purchase, no subscription",
     performanceStoreEyebrow: "Mac App Store",
-    performanceStoreTitle: "Buy Coder Performance Analysis",
+    performanceStoreTitle: "Product listing",
     performanceStoreText:
       "The regular version is distributed through the Mac App Store. The final product link will be added here once the App Store page is available.",
-    performanceStoreAria: "Open Mac App Store",
     performanceBundleTitle: "Bundles for youth academies",
     performanceBundleText:
       "For youth academies and larger development structures, individual bundles with custom adjustments and different conditions may be available outside the App Store.",
     performanceCompatEyebrow: "Compatibility",
     performanceCompatTitle: "Connected to the Coder workflow",
     performanceCompatText:
-      "Coder Performance is the macOS hub for projects coming from Coder Mobile, Coder Phone, or other analysis sources.",
+      "Coder Performance Analytics is the macOS hub for projects coming from Coder Mobile, Coder Phone, or other analysis sources.",
     performanceCompatOne: "Import and export of project and XML data",
     performanceCompatTwo: "Highlights, presentations, and analysis views per project",
     performanceCompatThree: "Prepared for team workflows and recurring match analysis",
     performanceCompatFour: "Multilingual: German, English, Spanish, and French",
   },
   fr: {
-    performancePageTitle: "Coder Performance",
+    performancePageTitle: "Coder Performance Analytics",
     performanceMetaDescription:
-      "Coder Performance Analysis : analyse vidéo, gestion de projets, highlights, présentations, exports et évaluations dans un workflow macOS.",
-    performanceEyebrow: "Coder Performance",
+      "Coder Performance Analytics : analyse vidéo, gestion de projets, highlights, présentations, exports et évaluations dans un workflow macOS.",
+    performanceEyebrow: "Coder Performance Analytics",
     performanceTitle: "Analyse vidéo sans abonnement",
     performanceText:
-      "Coder Performance Analysis regroupe gestion de projets, lecteur vidéo, tagging, highlights, présentations, exports et vues d’analyse dans un workflow macOS. L’app reste accessible aux débutants tout en étant assez solide pour le travail d’analyse professionnel.",
+      "Coder Performance Analytics regroupe gestion de projets, lecteur vidéo, tagging, highlights, présentations, exports et vues d’analyse dans un workflow macOS. L’app reste accessible aux débutants tout en étant assez solide pour le travail d’analyse professionnel.",
     performancePitchText:
       "Pour coachs, analystes, enseignants, clubs, académies et environnements professionnels qui veulent réunir vidéo, données et communication au même endroit.",
     performanceTourCta: "Voir les modules",
     performanceDownloadCta: "Prix & licence",
-    performanceHeroAria: "Mockup MacBook Pro de Coder Performance",
+    performanceHeroAria: "Mockup MacBook Pro de Coder Performance Analytics",
     performanceHeroAlt:
-      "Coder Performance Analysis sur un écran MacBook Pro avec lecteur vidéo, tagging et timeline",
-    performancePlaceholderHero: "Aperçu Coder Performance Analysis",
+      "Coder Performance Analytics sur un écran MacBook Pro avec lecteur vidéo, tagging et timeline",
+    performancePlaceholderHero: "Aperçu Coder Performance Analytics",
     performanceAudienceEyebrow: "Public cible",
     performanceAudienceTitle: "Pour tous ceux qui veulent rendre l’analyse utilisable",
     performanceAudienceText:
-      "Coder Performance Analysis n’est pas réservé aux spécialistes. L’interface reste calme et compréhensible, tandis que les outils offrent assez de profondeur pour les utilisateurs ambitieux et professionnels.",
+      "Coder Performance Analytics n’est pas réservé aux spécialistes. L’interface reste calme et compréhensible, tandis que les outils offrent assez de profondeur pour les utilisateurs ambitieux et professionnels.",
     performanceAudienceCoachTitle: "Entraîneurs & coachs",
     performanceAudienceCoachText:
       "Collecter des scènes de match, préparer le feedback et utiliser rapidement les contenus en réunion.",
@@ -1290,9 +1282,9 @@ const performanceTranslations = {
     performanceWorkflowText:
       "L’app réunit le travail d’analyse typique dans un flux clair : créer des projets, importer des vidéos, marquer des scènes, filtrer les highlights, créer des présentations et exporter les données.",
     performancePlaceholderProject:
-      "Gestion de projets Coder Performance avec projets enregistrés et fichiers de projet",
+      "Gestion de projets Coder Performance Analytics avec projets enregistrés et fichiers de projet",
     performancePlaceholderVideo:
-      "Vue de filtres Coder Performance pour retrouver des scènes enregistrées",
+      "Vue de filtres Coder Performance Analytics pour retrouver des scènes enregistrées",
     performancePlaceholderAnalysis: "Placeholder analyse",
     performanceStepOneTitle: "Organiser les projets",
     performanceStepOneText:
@@ -1328,47 +1320,45 @@ const performanceTranslations = {
     performanceLicenseEyebrow: "Prix & licence",
     performanceLicenseTitle: "Acheter une fois, utiliser durablement",
     performanceLicenseText:
-      "Coder Performance Analysis sera disponible sur l’App Store pour 149 euros. Il n’y a pas d’abonnement ni de frais de licence récurrents. Toutes les mises à jour de la version achetée sont incluses gratuitement. La distribution et les mises à jour régulières passent par l’App Store.",
+      "Coder Performance Analytics sera disponible sur le Mac App Store. Il n’y a pas d’abonnement ni de frais de licence récurrents. Toutes les mises à jour de la version achetée sont incluses gratuitement. La distribution et les mises à jour régulières passent par l’App Store.",
     performancePriceLabel: "Prix App Store",
-    performancePriceValue: "149 €",
     performancePriceText: "Paiement unique, pas d’abonnement",
     performanceStoreEyebrow: "Mac App Store",
-    performanceStoreTitle: "Acheter Coder Performance Analysis",
+    performanceStoreTitle: "Fiche de l’app",
     performanceStoreText:
       "La version régulière est distribuée via le Mac App Store. Le lien final du produit sera ajouté ici dès que la page App Store sera disponible.",
-    performanceStoreAria: "Ouvrir le Mac App Store",
     performanceBundleTitle: "Bundles pour centres de formation",
     performanceBundleText:
       "Pour les centres de formation et grandes structures de développement, des bundles individuels avec adaptations et conditions différentes peuvent être proposés hors App Store.",
     performanceCompatEyebrow: "Compatibilité",
     performanceCompatTitle: "Connecté au workflow Coder",
     performanceCompatText:
-      "Coder Performance est le centre macOS pour les projets venant de Coder Mobile, Coder Phone ou d’autres sources d’analyse.",
+      "Coder Performance Analytics est le centre macOS pour les projets venant de Coder Mobile, Coder Phone ou d’autres sources d’analyse.",
     performanceCompatOne: "Import et export de données projet et XML",
     performanceCompatTwo: "Highlights, présentations et vues d’analyse par projet",
     performanceCompatThree: "Préparé pour les workflows d’équipe et les analyses de match récurrentes",
     performanceCompatFour: "Multilingue : allemand, anglais, espagnol et français",
   },
   es: {
-    performancePageTitle: "Coder Performance",
+    performancePageTitle: "Coder Performance Analytics",
     performanceMetaDescription:
-      "Coder Performance Analysis: análisis de vídeo, gestión de proyectos, highlights, presentaciones, exportaciones y evaluaciones en un workflow macOS.",
-    performanceEyebrow: "Coder Performance",
+      "Coder Performance Analytics: análisis de vídeo, gestión de proyectos, highlights, presentaciones, exportaciones y evaluaciones en un workflow macOS.",
+    performanceEyebrow: "Coder Performance Analytics",
     performanceTitle: "Análisis de vídeo sin suscripción",
     performanceText:
-      "Coder Performance Analysis reúne gestión de proyectos, reproductor de vídeo, etiquetado, highlights, presentaciones, exportaciones y vistas de análisis en un workflow macOS. La app es accesible para principiantes y a la vez suficientemente robusta para el trabajo profesional.",
+      "Coder Performance Analytics reúne gestión de proyectos, reproductor de vídeo, etiquetado, highlights, presentaciones, exportaciones y vistas de análisis en un workflow macOS. La app es accesible para principiantes y a la vez suficientemente robusta para el trabajo profesional.",
     performancePitchText:
       "Para entrenadores, analistas, docentes, clubes, academias y entornos profesionales que quieren reunir vídeo, datos y comunicación en un solo lugar.",
     performanceTourCta: "Ver módulos",
     performanceDownloadCta: "Precio y licencia",
-    performanceHeroAria: "Mockup de Coder Performance en MacBook Pro",
+    performanceHeroAria: "Mockup de Coder Performance Analytics en MacBook Pro",
     performanceHeroAlt:
-      "Coder Performance Analysis en una pantalla de MacBook Pro con reproductor de vídeo, etiquetado y timeline",
-    performancePlaceholderHero: "Vista previa de Coder Performance Analysis",
+      "Coder Performance Analytics en una pantalla de MacBook Pro con reproductor de vídeo, etiquetado y timeline",
+    performancePlaceholderHero: "Vista previa de Coder Performance Analytics",
     performanceAudienceEyebrow: "Público objetivo",
     performanceAudienceTitle: "Para todos los que quieren hacer útil el análisis",
     performanceAudienceText:
-      "Coder Performance Analysis no está pensada solo para especialistas. La interfaz se mantiene clara y comprensible, mientras las herramientas ofrecen suficiente profundidad para usuarios ambiciosos y profesionales.",
+      "Coder Performance Analytics no está pensada solo para especialistas. La interfaz se mantiene clara y comprensible, mientras las herramientas ofrecen suficiente profundidad para usuarios ambiciosos y profesionales.",
     performanceAudienceCoachTitle: "Entrenadores & coaches",
     performanceAudienceCoachText:
       "Recopilar escenas de partido, preparar feedback y usar contenido rápidamente en reuniones.",
@@ -1386,9 +1376,9 @@ const performanceTranslations = {
     performanceWorkflowText:
       "La app une el trabajo de análisis típico en un flujo claro: crear proyectos, importar vídeos, marcar escenas, filtrar highlights, crear presentaciones y exportar datos.",
     performancePlaceholderProject:
-      "Gestión de proyectos de Coder Performance con proyectos guardados y archivos de proyecto",
+      "Gestión de proyectos de Coder Performance Analytics con proyectos guardados y archivos de proyecto",
     performancePlaceholderVideo:
-      "Vista de filtros de Coder Performance para encontrar escenas guardadas",
+      "Vista de filtros de Coder Performance Analytics para encontrar escenas guardadas",
     performancePlaceholderAnalysis: "Placeholder de análisis",
     performanceStepOneTitle: "Organizar proyectos",
     performanceStepOneText:
@@ -1424,22 +1414,20 @@ const performanceTranslations = {
     performanceLicenseEyebrow: "Precio y licencia",
     performanceLicenseTitle: "Comprar una vez, usar de forma permanente",
     performanceLicenseText:
-      "Coder Performance Analysis estará disponible en el App Store por 149 euros. No hay suscripción ni costes de licencia recurrentes. Todas las actualizaciones dentro de la versión comprada están incluidas gratis. La distribución y las actualizaciones regulares se realizan a través del App Store.",
+      "Coder Performance Analytics estará disponible en el Mac App Store. No hay suscripción ni costes de licencia recurrentes. Todas las actualizaciones dentro de la versión comprada están incluidas gratis. La distribución y las actualizaciones regulares se realizan a través del App Store.",
     performancePriceLabel: "Precio App Store",
-    performancePriceValue: "149 €",
     performancePriceText: "Pago único, sin suscripción",
     performanceStoreEyebrow: "Mac App Store",
-    performanceStoreTitle: "Comprar Coder Performance Analysis",
+    performanceStoreTitle: "Ficha de la app",
     performanceStoreText:
       "La versión regular se distribuye a través del Mac App Store. El enlace final del producto se añadirá aquí cuando la página del App Store esté disponible.",
-    performanceStoreAria: "Abrir Mac App Store",
     performanceBundleTitle: "Bundles para academias juveniles",
     performanceBundleText:
       "Para centros de formación y estructuras de desarrollo más grandes, pueden existir bundles individuales fuera del App Store con adaptaciones y condiciones distintas.",
     performanceCompatEyebrow: "Compatibilidad",
     performanceCompatTitle: "Conectado al workflow de Coder",
     performanceCompatText:
-      "Coder Performance es el centro macOS para proyectos que vienen de Coder Mobile, Coder Phone u otras fuentes de análisis.",
+      "Coder Performance Analytics es el centro macOS para proyectos que vienen de Coder Mobile, Coder Phone u otras fuentes de análisis.",
     performanceCompatOne: "Importación y exportación de datos de proyecto y XML",
     performanceCompatTwo: "Highlights, presentaciones y vistas de análisis por proyecto",
     performanceCompatThree: "Preparado para workflows de equipo y análisis recurrente de partidos",
@@ -1453,19 +1441,19 @@ Object.entries(performanceTranslations).forEach(([language, values]) => {
 
 const lightTranslations = {
   "de": {
-    "lightPageTitle": "Coder light – Videoanalyse für macOS",
-    "lightMetaDescription": "Coder light: Coder-Projekte mit maximal zwei Perspektiven öffnen, Panels teilen, Szenen taggen, präsentieren und Highlights exportieren.",
-    "lightEyebrow": "Coder light · Für macOS",
+    "lightPageTitle": "Coder Light – Videoanalyse für macOS",
+    "lightMetaDescription": "Coder Light: Coder-Projekte mit maximal zwei Perspektiven öffnen, Panels teilen, Szenen taggen, präsentieren und Highlights exportieren.",
+    "lightEyebrow": "Coder Light · Für macOS",
     "lightTitle": "Deine Analyse.\nDein Team.\nEin gemeinsamer Workflow.",
     "lightIntro": "Sportvideoanalyse mit Fokus auf das Wesentliche: Videos organisieren, Szenen markieren und Erkenntnisse ans Team weitergeben. In der vertrauten Coder-Welt.",
     "lightNote": "Projekte aus der großen Coder-Version öffnen. Mit maximal 2 Perspektiven. Panels teilen und gemeinsam weiterarbeiten.",
-    "lightExplore": "Coder light entdecken",
-    "lightCompare": "Mit Coder Performance vergleichen",
+    "lightExplore": "Coder Light entdecken",
+    "lightCompare": "Mit Coder Performance Analytics vergleichen",
     "lightCompatEyebrow": "Ein Coder-Workflow",
     "lightCompatTitle": "Volle Projektkompatibilität.\nKlarer Funktionsumfang.",
-    "lightCompatText": "Coder light und Coder Performance sprechen dieselbe Projektsprache. Du kannst Projekte der Vollversion in light öffnen und Light-Projekte in Coder Performance weiterverwenden. In light stehen dir maximal zwei Videoperspektiven und der Funktionsumfang der Light-Version zur Verfügung.",
+    "lightCompatText": "Coder Light und Coder Performance Analytics sprechen dieselbe Projektsprache. Du kannst Projekte der Vollversion in light öffnen und Light-Projekte in Coder Performance Analytics weiterverwenden. In light stehen dir maximal zwei Videoperspektiven und der Funktionsumfang der Light-Version zur Verfügung.",
     "lightProjectsTitle": "Projekte gemeinsam nutzen",
-    "lightProjectsText": "Öffne Projekte aus Coder Performance in Coder light und arbeite innerhalb des Light-Funktionsumfangs weiter. Auch der Weg zurück in die Vollversion gehört zum Workflow.",
+    "lightProjectsText": "Öffne Projekte aus Coder Performance Analytics in Coder Light und arbeite innerhalb des Light-Funktionsumfangs weiter. Auch der Weg zurück in die Vollversion gehört zum Workflow.",
     "lightPanelsTitle": "Panels teilen",
     "lightPanelsText": "Nutze gemeinsame Code- und Labelpanels: importieren, bearbeiten, exportieren und mit anderen im Team teilen. So bleibt eure Tagging-Struktur konsistent.",
     "lightLimitTitle": "Maximal 2 Perspektiven",
@@ -1483,28 +1471,27 @@ const lightTranslations = {
     "lightHighlightsText": "Markiere besondere Spieler- und Mannschaftsszenen aus Spielen und Trainingseinheiten als Highlights – etwa Tore, erfolgreiche Angriffe oder starke Einzelaktionen. Sammle diese Momente über die gesamte Saison hinweg zentral im Highlight-Bereich.",
     "lightHighlightsFilterText": "Filtere deine Sammlung gezielt, zum Beispiel nach einem Spieler, und finde seine persönlichen Saison-Highlights schnell wieder. So stellst du passende Szenen für Individualanalysen, Mannschaftsbesprechungen oder einen Saisonrückblick zusammen. Deine Auswahl kannst du als einzelne Clips oder als zusammenhängendes Highlightvideo in MP4 exportieren.",
     "lightNextTitle": "Klein anfangen. Gemeinsam weiterkommen.",
-    "lightNextText": "Coder light konzentriert sich auf deinen Analysealltag. Wenn du zusätzliche Funktionen brauchst, kannst du deine Light-Projekte in Coder Performance weiterverwenden. Deine Projekte und Medien liegen lokal auf deinem Mac.",
-    "lightContact": "Fragen zu Coder light",
-    "lightPrivacy": "Datenschutz für Coder light",
-    "lightTagAlt": "Coder light: Tagging mit Codes, Labels und Timeline",
-    "lightPresentationAlt": "Coder light: Präsentation mit Szenen und Zeichnungen",
-    "lightHighlightsAlt": "Coder light: Highlights und Clip-Export",
-    "navIOS": "Coder für iOS"
+    "lightNextText": "Coder Light konzentriert sich auf deinen Analysealltag. Wenn du zusätzliche Funktionen brauchst, kannst du deine Light-Projekte in Coder Performance Analytics weiterverwenden. Deine Projekte und Medien liegen lokal auf deinem Mac.",
+    "lightContact": "Fragen zu Coder Light",
+    "lightPrivacy": "Datenschutz für Coder Light",
+    "lightTagAlt": "Coder Light: Tagging mit Codes, Labels und Timeline",
+    "lightPresentationAlt": "Coder Light: Präsentation mit Szenen und Zeichnungen",
+    "lightHighlightsAlt": "Coder Light: Highlights und Clip-Export",
   },
   "en": {
-    "lightPageTitle": "Coder light – Video analysis for macOS",
-    "lightMetaDescription": "Coder light: open Coder projects with up to two perspectives, share panels, tag scenes, present and export highlights.",
-    "lightEyebrow": "Coder light · For macOS",
+    "lightPageTitle": "Coder Light – Video analysis for macOS",
+    "lightMetaDescription": "Coder Light: open Coder projects with up to two perspectives, share panels, tag scenes, present and export highlights.",
+    "lightEyebrow": "Coder Light · For macOS",
     "lightTitle": "Your analysis.\nYour team.\nOne shared workflow.",
     "lightIntro": "Sports video analysis focused on the essentials: organize videos, tag scenes and share insights with your team. In the familiar Coder environment.",
     "lightNote": "Open projects from the full version of Coder. With up to 2 perspectives. Share panels and keep working together.",
-    "lightExplore": "Explore Coder light",
-    "lightCompare": "Compare with Coder Performance",
+    "lightExplore": "Explore Coder Light",
+    "lightCompare": "Compare with Coder Performance Analytics",
     "lightCompatEyebrow": "One Coder workflow",
     "lightCompatTitle": "Full project compatibility.\nA focused feature set.",
-    "lightCompatText": "Coder light and Coder Performance share a project format. Open full-version projects in light and continue using Light projects in Coder Performance. Light supports up to two video perspectives and the features included in the Light version.",
+    "lightCompatText": "Coder Light and Coder Performance Analytics share a project format. Open full-version projects in light and continue using Light projects in Coder Performance Analytics. Light supports up to two video perspectives and the features included in the Light version.",
     "lightProjectsTitle": "Share projects",
-    "lightProjectsText": "Open Coder Performance projects in Coder light and continue working with the Light feature set. You can also take your projects back to the full version.",
+    "lightProjectsText": "Open Coder Performance Analytics projects in Coder Light and continue working with the Light feature set. You can also take your projects back to the full version.",
     "lightPanelsTitle": "Share panels",
     "lightPanelsText": "Use shared code and label panels: import, edit, export and share them with your team. Keep your tagging structure consistent.",
     "lightLimitTitle": "Up to 2 perspectives",
@@ -1522,28 +1509,27 @@ const lightTranslations = {
     "lightHighlightsText": "Mark standout player and team scenes from matches and training sessions as highlights – from goals and successful attacks to great individual actions. Collect these moments in the Highlights module throughout the season.",
     "lightHighlightsFilterText": "Filter your collection, for example by player, to quickly find their personal season highlights. Select the right scenes for individual analysis, team meetings or a season review. Export your selection as individual clips or a combined MP4 highlight video.",
     "lightNextTitle": "Start small. Keep working together.",
-    "lightNextText": "Coder light focuses on everyday analysis. When you need more features, continue using your Light projects in Coder Performance. Your projects and media stay locally on your Mac.",
-    "lightContact": "Ask about Coder light",
-    "lightPrivacy": "Coder light privacy",
-    "lightTagAlt": "Coder light: tagging with codes, labels and timeline",
-    "lightPresentationAlt": "Coder light: presentation with scenes and drawings",
-    "lightHighlightsAlt": "Coder light: highlights and clip export",
-    "navIOS": "Coder for iOS"
+    "lightNextText": "Coder Light focuses on everyday analysis. When you need more features, continue using your Light projects in Coder Performance Analytics. Your projects and media stay locally on your Mac.",
+    "lightContact": "Ask about Coder Light",
+    "lightPrivacy": "Coder Light privacy",
+    "lightTagAlt": "Coder Light: tagging with codes, labels and timeline",
+    "lightPresentationAlt": "Coder Light: presentation with scenes and drawings",
+    "lightHighlightsAlt": "Coder Light: highlights and clip export",
   },
   "fr": {
-    "lightPageTitle": "Coder light – Analyse vidéo pour macOS",
-    "lightMetaDescription": "Coder light : ouvrez des projets Coder avec deux angles maximum, partagez des panneaux, marquez des scènes et exportez des clips.",
-    "lightEyebrow": "Coder light · Pour macOS",
+    "lightPageTitle": "Coder Light – Analyse vidéo pour macOS",
+    "lightMetaDescription": "Coder Light : ouvrez des projets Coder avec deux angles maximum, partagez des panneaux, marquez des scènes et exportez des clips.",
+    "lightEyebrow": "Coder Light · Pour macOS",
     "lightTitle": "Votre analyse.\nVotre équipe.\nUn workflow commun.",
     "lightIntro": "L’analyse vidéo sportive centrée sur l’essentiel : organiser vos vidéos, marquer les scènes et partager vos observations avec votre équipe. Dans l’environnement Coder.",
     "lightNote": "Ouvrez les projets de la version complète de Coder. Jusqu’à 2 angles. Partagez vos panneaux et travaillez ensemble.",
-    "lightExplore": "Découvrir Coder light",
-    "lightCompare": "Comparer avec Coder Performance",
+    "lightExplore": "Découvrir Coder Light",
+    "lightCompare": "Comparer avec Coder Performance Analytics",
     "lightCompatEyebrow": "Un workflow Coder",
     "lightCompatTitle": "Compatibilité des projets.\nDes fonctions ciblées.",
-    "lightCompatText": "Coder light et Coder Performance partagent le même format de projet. Ouvrez les projets de la version complète dans light et poursuivez vos projets Light dans Coder Performance. Light prend en charge deux angles vidéo maximum et les fonctions de la version Light.",
+    "lightCompatText": "Coder Light et Coder Performance Analytics partagent le même format de projet. Ouvrez les projets de la version complète dans light et poursuivez vos projets Light dans Coder Performance Analytics. Light prend en charge deux angles vidéo maximum et les fonctions de la version Light.",
     "lightProjectsTitle": "Partager les projets",
-    "lightProjectsText": "Ouvrez les projets Coder Performance dans Coder light et poursuivez avec les fonctions de Light. Vous pouvez aussi revenir à la version complète.",
+    "lightProjectsText": "Ouvrez les projets Coder Performance Analytics dans Coder Light et poursuivez avec les fonctions de Light. Vous pouvez aussi revenir à la version complète.",
     "lightPanelsTitle": "Partager les panneaux",
     "lightPanelsText": "Importez, modifiez, exportez et partagez vos panneaux de codes et de labels avec votre équipe pour conserver une structure de marquage cohérente.",
     "lightLimitTitle": "2 angles maximum",
@@ -1561,28 +1547,27 @@ const lightTranslations = {
     "lightHighlightsText": "Marquez comme highlights les meilleures scènes individuelles et collectives des matchs et des entraînements : buts, attaques réussies ou belles actions individuelles. Retrouvez ces moments dans le module Highlights tout au long de la saison.",
     "lightHighlightsFilterText": "Filtrez votre collection, par exemple par joueur, pour retrouver rapidement ses highlights de la saison. Sélectionnez les scènes adaptées à une analyse individuelle, une réunion d’équipe ou un bilan de saison. Exportez votre sélection en clips individuels ou en une vidéo de highlights au format MP4.",
     "lightNextTitle": "Commencez simplement. Avancez ensemble.",
-    "lightNextText": "Coder light se concentre sur l’analyse quotidienne. Pour plus de fonctions, poursuivez vos projets Light dans Coder Performance. Vos projets et médias restent en local sur votre Mac.",
-    "lightContact": "Questions sur Coder light",
-    "lightPrivacy": "Confidentialité de Coder light",
-    "lightTagAlt": "Coder light : marquage avec codes, labels et timeline",
-    "lightPresentationAlt": "Coder light : présentation avec scènes et dessins",
-    "lightHighlightsAlt": "Coder light : highlights et export de clips",
-    "navIOS": "Coder pour iOS"
+    "lightNextText": "Coder Light se concentre sur l’analyse quotidienne. Pour plus de fonctions, poursuivez vos projets Light dans Coder Performance Analytics. Vos projets et médias restent en local sur votre Mac.",
+    "lightContact": "Questions sur Coder Light",
+    "lightPrivacy": "Confidentialité de Coder Light",
+    "lightTagAlt": "Coder Light : marquage avec codes, labels et timeline",
+    "lightPresentationAlt": "Coder Light : présentation avec scènes et dessins",
+    "lightHighlightsAlt": "Coder Light : highlights et export de clips",
   },
   "es": {
-    "lightPageTitle": "Coder light – Análisis de vídeo para macOS",
-    "lightMetaDescription": "Coder light: abre proyectos Coder con hasta dos perspectivas, comparte paneles, etiqueta escenas y exporta clips.",
-    "lightEyebrow": "Coder light · Para macOS",
+    "lightPageTitle": "Coder Light – Análisis de vídeo para macOS",
+    "lightMetaDescription": "Coder Light: abre proyectos Coder con hasta dos perspectivas, comparte paneles, etiqueta escenas y exporta clips.",
+    "lightEyebrow": "Coder Light · Para macOS",
     "lightTitle": "Tu análisis.\nTu equipo.\nUn flujo compartido.",
     "lightIntro": "Análisis deportivo centrado en lo esencial: organiza vídeos, etiqueta escenas y comparte conclusiones con tu equipo. En el entorno Coder.",
     "lightNote": "Abre proyectos de la versión completa de Coder. Con hasta 2 perspectivas. Comparte paneles y sigue trabajando en equipo.",
-    "lightExplore": "Descubrir Coder light",
-    "lightCompare": "Comparar con Coder Performance",
+    "lightExplore": "Descubrir Coder Light",
+    "lightCompare": "Comparar con Coder Performance Analytics",
     "lightCompatEyebrow": "Un flujo Coder",
     "lightCompatTitle": "Compatibilidad de proyectos.\nFunciones esenciales.",
-    "lightCompatText": "Coder light y Coder Performance comparten el formato de proyecto. Abre proyectos de la versión completa en light y continúa tus proyectos Light en Coder Performance. Light admite hasta dos perspectivas de vídeo y las funciones de la versión Light.",
+    "lightCompatText": "Coder Light y Coder Performance Analytics comparten el formato de proyecto. Abre proyectos de la versión completa en light y continúa tus proyectos Light en Coder Performance Analytics. Light admite hasta dos perspectivas de vídeo y las funciones de la versión Light.",
     "lightProjectsTitle": "Compartir proyectos",
-    "lightProjectsText": "Abre proyectos de Coder Performance en Coder light y sigue trabajando con las funciones de Light. También puedes volver a la versión completa.",
+    "lightProjectsText": "Abre proyectos de Coder Performance Analytics en Coder Light y sigue trabajando con las funciones de Light. También puedes volver a la versión completa.",
     "lightPanelsTitle": "Compartir paneles",
     "lightPanelsText": "Importa, edita, exporta y comparte paneles de códigos y etiquetas con tu equipo. Mantén una estructura de etiquetado coherente.",
     "lightLimitTitle": "Hasta 2 perspectivas",
@@ -1600,41 +1585,40 @@ const lightTranslations = {
     "lightHighlightsText": "Marca como highlights las mejores escenas de jugadores y del equipo en partidos y entrenamientos: goles, ataques exitosos o grandes acciones individuales. Reúne estos momentos en el módulo Highlights a lo largo de toda la temporada.",
     "lightHighlightsFilterText": "Filtra tu colección, por ejemplo por jugador, para encontrar rápidamente sus highlights de la temporada. Selecciona las escenas adecuadas para análisis individuales, reuniones de equipo o un resumen de temporada. Exporta tu selección como clips individuales o como un vídeo de highlights en MP4.",
     "lightNextTitle": "Empieza sencillo. Avanza en equipo.",
-    "lightNextText": "Coder light se centra en el análisis diario. Si necesitas más funciones, continúa tus proyectos Light en Coder Performance. Tus proyectos y medios se guardan localmente en tu Mac.",
-    "lightContact": "Preguntas sobre Coder light",
-    "lightPrivacy": "Privacidad de Coder light",
-    "lightTagAlt": "Coder light: etiquetado con códigos, etiquetas y línea de tiempo",
-    "lightPresentationAlt": "Coder light: presentación con escenas y dibujos",
-    "lightHighlightsAlt": "Coder light: highlights y exportación de clips",
-    "navIOS": "Coder para iOS"
+    "lightNextText": "Coder Light se centra en el análisis diario. Si necesitas más funciones, continúa tus proyectos Light en Coder Performance Analytics. Tus proyectos y medios se guardan localmente en tu Mac.",
+    "lightContact": "Preguntas sobre Coder Light",
+    "lightPrivacy": "Privacidad de Coder Light",
+    "lightTagAlt": "Coder Light: etiquetado con códigos, etiquetas y línea de tiempo",
+    "lightPresentationAlt": "Coder Light: presentación con escenas y dibujos",
+    "lightHighlightsAlt": "Coder Light: highlights y exportación de clips",
   }
 };
 const lightMediaTranslations = {
   "de": {
-    "lightVideoTitle": "Coder light in Aktion",
+    "lightVideoTitle": "Coder Light in Aktion",
     "lightVideoPlaceholder": "Hier folgt das YouTube-Video.",
-    "lightVideoCaption": "Video-Vorschau · Coder light",
+    "lightVideoCaption": "Video-Vorschau · Coder Light",
     "lightAICaption": "KI-generiertes Bild in der Videofläche.",
     "lightStadiumAlt": "KI-generierte Angriffsszene im Fußballstadion"
   },
   "en": {
-    "lightVideoTitle": "Coder light in action",
+    "lightVideoTitle": "Coder Light in action",
     "lightVideoPlaceholder": "The YouTube video will appear here.",
-    "lightVideoCaption": "Video preview · Coder light",
+    "lightVideoCaption": "Video preview · Coder Light",
     "lightAICaption": "AI-generated image in the video area.",
     "lightStadiumAlt": "AI-generated attacking scene in a football stadium"
   },
   "fr": {
-    "lightVideoTitle": "Coder light en action",
+    "lightVideoTitle": "Coder Light en action",
     "lightVideoPlaceholder": "La vidéo YouTube sera disponible ici.",
-    "lightVideoCaption": "Aperçu vidéo · Coder light",
+    "lightVideoCaption": "Aperçu vidéo · Coder Light",
     "lightAICaption": "Image générée par IA dans la zone vidéo.",
     "lightStadiumAlt": "Scène d’attaque dans un stade de football générée par IA"
   },
   "es": {
-    "lightVideoTitle": "Coder light en acción",
+    "lightVideoTitle": "Coder Light en acción",
     "lightVideoPlaceholder": "El vídeo de YouTube aparecerá aquí.",
-    "lightVideoCaption": "Vista previa del vídeo · Coder light",
+    "lightVideoCaption": "Vista previa del vídeo · Coder Light",
     "lightAICaption": "Imagen generada por IA en el área de vídeo.",
     "lightStadiumAlt": "Escena de ataque en un estadio de fútbol generada por IA"
   }
@@ -1829,6 +1813,7 @@ const sharedPageTranslations = {
 };
 Object.keys(translations).forEach((language) => {
   Object.assign(translations[language], sharedPageTranslations[language]);
+  if (typeof productTranslations !== "undefined") Object.assign(translations[language], productTranslations[language]);
   if (typeof coderTVTranslations !== "undefined") Object.assign(translations[language], coderTVTranslations[language]);
   if (typeof keepersyncTranslations !== "undefined") {
     Object.assign(translations[language], keepersyncTranslations[language]);
@@ -1971,7 +1956,7 @@ function selectModuleVideo(card) {
   const titleText =
     dictionary[card.dataset.titleKey] ||
     card.querySelector("h3")?.textContent ||
-    "Coder Performance";
+    "Coder Performance Analytics";
   const videoTitle =
     dictionary[card.dataset.videoTitleKey] || titleText;
 

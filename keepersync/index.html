@@ -6,47 +6,64 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="KeeperSync Studio für macOS: Referenz- und Hintertorvideos synchronisieren, Clips zusammenführen und Spiele exportieren. Lokal auf deinem Mac. Basic kostenlos." name="description"/>
 <title>KeeperSync Studio – Deine Aufnahmen. Ein Spiel. | Coder</title>
-<link href="../assets/keepersync/icon.png" rel="icon" type="image/png"/>
-<link href="../styles.css" rel="stylesheet"/>
+<link href="../assets/keepersync/icon.png?v=2" rel="icon" type="image/png"/>
+<link href="/styles.css?v=ecosystem" rel="stylesheet"/>
 <link href="keepersync.css?v=text-hero-1" rel="stylesheet"/>
 </head>
 <body class="keepersync-theme" data-meta-description-key="ks119" data-page-title-key="ks118">
 <a class="skip-link" data-i18n="ks1" href="#main">Zum Inhalt</a>
 <header class="site-header">
-<a aria-label="Coder Startseite" class="brand" data-i18n-attr="aria-label:ks103" href="/">
-<img alt="" aria-hidden="true" class="brand-icon" height="56" src="../assets/icons/coder-macos.png" width="56"/>
-<span class="brand-copy">
-<span class="brand-kicker" data-i18n="ks2">Videoanalyse App</span>
-<span class="brand-title">Coder</span>
-</span>
-</a>
-<nav aria-label="Hauptnavigation" class="main-nav" data-i18n-attr="aria-label:ks104">
-<a href="/performance/">Coder Performance</a>
-<details class="nav-dropdown">
-<summary><span data-i18n="navIOS">Coder für iOS</span><span aria-hidden="true" class="nav-chevron"></span></summary>
-<div class="nav-dropdown-panel">
-<a href="/mobile/"><img alt="" height="36" src="/assets/icons/coder-mobile.png" width="36"/><span>Coder Mobile App<small>iPad</small></span></a>
-<a href="/phone/"><img alt="" height="36" src="/assets/icons/coder-phone.png" width="36"/><span>Coder Phone App<small>iPhone</small></span></a>
-<a href="/watch/"><img alt="" height="36" src="/assets/icons/coder-watch.png" width="36"/><span>Coder Watch<small>Apple Watch</small></span></a>
-</div>
-</details>
-<a href="/light/">Coder light</a>
-<a href="/tv/">CoderTV</a>
-<a aria-current="page" href="/keepersync/">KeeperSync Studio</a>
-<a data-i18n="ks3" href="#keepersync-download">Download</a>
-<a data-i18n="ks4" href="#keepersync-contact">Kontakt</a>
-</nav>
-<div aria-label="Sprache auswählen" class="language-switcher" data-i18n-attr="aria-label:languageAria">
-<button class="language-option active" data-lang="de" type="button">DE</button>
-<button class="language-option" data-lang="en" type="button">EN</button>
-<button class="language-option" data-lang="fr" type="button">FR</button>
-<button class="language-option" data-lang="es" type="button">ES</button>
-</div></header>
+      <a class="brand" href="/" aria-label="Coder Startseite" data-i18n-attr="aria-label:brandAria">
+        <img class="brand-icon" src="/assets/icons/coder-macos.png?v=2" width="42" height="42" alt="" />
+        <span class="brand-title">Coder</span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation" data-i18n-attr="aria-label:mainNavAria">
+        <a href="/light/">Coder Light</a>
+        <details class="nav-dropdown">
+          <summary><span data-i18n="navProducts">Profi-Produkte</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+          <div class="nav-dropdown-panel">
+            <a class="nav-overview" href="/produkte/">
+              <span data-i18n="navOverview">Alle Profi-Produkte</span><span aria-hidden="true">→</span>
+            </a>
+            <div class="nav-product-groups">
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupAnalysis">Analysieren &amp; annotieren</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/performance/"><img src="/assets/icons/coder-macos.png?v=2" width="36" height="36" alt="" /><span>Coder Performance Analytics<small>macOS</small></span></a>
+                <a href="/tracker/"><img src="/assets/icons/coder-tracker.png" width="36" height="36" alt="" /><span>Coder Tracker<small>macOS</small></span></a>
+              </details>
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupTagging">Live taggen</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/phone/"><img src="/assets/icons/coder-phone.png?v=2" width="36" height="36" alt="" /><span>Coder Phone<small>iPhone</small></span></a>
+                <a href="/mobile/"><img src="/assets/icons/coder-mobile.png?v=2" width="36" height="36" alt="" /><span>Coder Mobile<small>iPad</small></span></a>
+              </details>
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupReview">Ansehen &amp; präsentieren</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/view/"><img src="/assets/icons/coder-view.png" width="36" height="36" alt="" /><span>Coder View<small>macOS · iOS · Android</small></span></a>
+                <a href="/tv/"><img src="/assets/icons/codertv.png" width="36" height="36" alt="" /><span>CoderTV<small>Apple TV</small></span></a>
+              </details>
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupStreams">Streamen &amp; konvertieren</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/stream/"><img src="/assets/icons/coder-stream.png" width="36" height="36" alt="" /><span>Coder Stream<small>macOS</small></span></a>
+                <a href="/convert/"><img src="/assets/icons/coder-convert.png" width="36" height="36" alt="" /><span>Coder Convert<small>macOS</small></span></a>
+              </details>
+            </div>
+          </div>
+        </details>
+        <a href="/downloads/" data-i18n="navDownloads">Downloads</a>
+        <a href="/#contact" data-i18n="navContact">Kontakt</a>
+      </nav>
+      <div class="language-switcher" aria-label="Sprache auswählen" data-i18n-attr="aria-label:languageAria">
+        <button class="language-option active" type="button" data-lang="de" aria-pressed="true">DE</button>
+        <button class="language-option" type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button class="language-option" type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button class="language-option" type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </header>
 <main class="mobile-page keepersync-page" id="main">
 <section aria-labelledby="keepersync-title" class="section mobile-page-hero">
 <div class="mobile-hero">
 <div class="mobile-copy">
-<p class="eyebrow" data-i18n="ks5">KeeperSync Studio · Für macOS</p>
+<p class="eyebrow app-hero-label"><img src="/assets/keepersync/icon.png?v=2" width="44" height="44" alt="" /><span data-i18n="ks5">KeeperSync Studio · Für macOS</span></p>
 <h1 id="keepersync-title"><span data-i18n="ks6">Deine Aufnahmen.</span><br/><span data-i18n="ks7">Ein Spiel.</span></h1>
 <p data-i18n="ks8">Synchronisiere die Aufnahmen deiner Actionkamera hinter dem Tor mit der normalen Spielaufnahme. Verbinde einzelne Clips und bereite eine zusätzliche Perspektive für deine Analysesoftware vor.</p>
 <p class="mobile-hero-note" data-i18n="ks9">Für Torwarttrainer, Analysten und Vereine, die das Spiel aus mehr als einer Perspektive sehen.</p>
@@ -80,9 +97,9 @@
 </ol>
 <div class="keepersync-analysis-software">
 <h3 data-i18n="ks31">Bereit für deinen Analyse-Workflow</h3>
-<p data-i18n="ks32">Nutze die vorbereiteten Videodateien in Coder Performance Analysis, Hudl Sportscode, SBG Focus oder einer anderen Analysesoftware mit Videoimport und mehreren Kameraperspektiven.</p>
+<p data-i18n="ks32">Nutze die vorbereiteten Videodateien in Coder Performance Analytics, Hudl Sportscode, SBG Focus oder einer anderen Analysesoftware mit Videoimport und mehreren Kameraperspektiven.</p>
 <ul aria-label="Analysesoftware" data-i18n-attr="aria-label:ks113">
-<li><a href="/performance/">Coder Performance Analysis <span aria-hidden="true">↗</span></a></li>
+<li><a href="/performance/">Coder Performance Analytics <span aria-hidden="true">↗</span></a></li>
 <li><span>Hudl Sportscode</span></li>
 <li><span>SBG Focus / Catapult</span></li>
 </ul>
@@ -112,7 +129,7 @@
 <p class="keepersync-caption" data-i18n="ks63">Screenshots der App mit KI-generiertem Beispielmaterial. Anklicken zum Vergrößern.</p>
 </section>
 <section aria-labelledby="download-title" class="section keepersync-download" id="keepersync-download">
-<div class="keepersync-download-panel"><div><p class="eyebrow" data-i18n="ks64">KeeperSync Studio Basic</p><h2 data-i18n="ks65" id="download-title">Dein Mac. Deine Videos.</h2><p data-i18n="ks66">Die Basic-Version ist kostenlos. Deine Aufnahmen werden lokal auf deinem Mac verarbeitet – ohne Upload und ohne Benutzerkonto.</p><p class="keepersync-status"><span aria-hidden="true"></span><span data-i18n="ks67">Im App Store eingereicht · Aktuell in Prüfung</span></p><p data-i18n="ks68">Der Download-Link folgt nach der Freigabe im Mac App Store.</p><a class="keepersync-text-link" data-i18n="ks69" href="/keepersync/datenschutz">Mehr zum Datenschutz →</a></div><aside class="keepersync-price"><img alt="" height="88" src="../assets/keepersync/icon.png" width="88"/><span>Basic</span><strong data-i18n="ks70">Kostenlos</strong><p><span data-i18n="ks71">Ab macOS 13</span><br/><span data-i18n="ks72">Apple Silicon &amp; Intel</span></p></aside></div>
+<div class="keepersync-download-panel"><div><p class="eyebrow" data-i18n="ks64">KeeperSync Studio Basic</p><h2 data-i18n="ks65" id="download-title">Dein Mac. Deine Videos.</h2><p data-i18n="ks66">Die Basic-Version ist kostenlos. Deine Aufnahmen werden lokal auf deinem Mac verarbeitet – ohne Upload und ohne Benutzerkonto.</p><p class="keepersync-status"><span aria-hidden="true"></span><span data-i18n="ks67">Im App Store eingereicht · Aktuell in Prüfung</span></p><p data-i18n="ks68">Der Download-Link folgt nach der Freigabe im Mac App Store.</p><a class="keepersync-text-link" data-i18n="ks69" href="/keepersync/datenschutz.html">Mehr zum Datenschutz →</a></div><aside class="keepersync-price"><img alt="" height="88" src="../assets/keepersync/icon.png?v=2" width="88"/><span>Basic</span><strong data-i18n="ks70">Kostenlos</strong><p><span data-i18n="ks71">Ab macOS 13</span><br/><span data-i18n="ks72">Apple Silicon &amp; Intel</span></p></aside></div>
 </section>
 <section aria-labelledby="support-title" class="section" id="keepersync-support"><div class="section-heading"><p class="eyebrow" data-i18n="ks73">Hilfe &amp; Support</p><h2 data-i18n="ks74" id="support-title">Schnell wieder im Spiel.</h2><p data-i18n="ks75">Erste Schritte und Antworten auf häufige Fragen.</p></div><div class="keepersync-faq"><details><summary data-i18n="ks76">Erste Schritte</summary><div><ol>
 <li data-i18n="ks77">Wähle dein Referenzvideo und füge die Hintertorvideos im Medienpool hinzu.</li>
@@ -130,7 +147,19 @@
 </div></section>
 <section aria-labelledby="contact-title" class="section contact" id="keepersync-contact"><div class="section-heading"><p class="eyebrow" data-i18n="ks4">Kontakt</p><h2 data-i18n="ks94" id="contact-title">Fragen zu KeeperSync Studio?</h2><p data-i18n="ks95">Für Support, Feedback und Fragen zur App erreichst du mich direkt per E-Mail.</p></div><div class="contact-panel"><div><h3>Markus Marchner</h3><p data-i18n="ks96">Nenne bei Supportfragen bitte deine App- und macOS-Version sowie die Schritte bis zum Problem. Sende zunächst keine vollständigen Spielaufnahmen oder personenbezogenen Daten.</p></div><a class="button primary" data-i18n="ks97" href="mailto:markusmarchner@coderapp.app">E-Mail schreiben</a></div></section>
 </main>
-<footer class="site-footer"><p>© 2026 Markus Marchner</p><nav aria-label="Rechtliches" data-i18n-attr="aria-label:ks117"><a data-i18n="ks98" href="../impressum.html">Impressum</a><a data-i18n="ks99" href="/keepersync/datenschutz">KeeperSync-Datenschutz</a><a data-i18n="ks100" href="../datenschutz.html">Website-Datenschutz</a><a data-i18n="ks101" href="../terms.html">Terms</a><a data-i18n="ks102" href="../cookies.html">Cookies</a></nav></footer>
-<script src="/keepersync/translations.js"></script><script src="/script.js"></script><script src="/navigation.js"></script>
+<footer class="site-footer">
+      <p data-i18n="footerCopyright">© 2026 Markus Marchner</p>
+      <nav aria-label="Weitere Tools" data-i18n-attr="aria-label:footerTools">
+        <a href="/keepersync/">KeeperSync Studio</a>
+      </nav>
+      <nav aria-label="Rechtliches" data-i18n-attr="aria-label:legalAria">
+        <a href="/impressum.html" data-i18n="footerImprint">Impressum</a>
+        <a href="/datenschutz.html" data-i18n="footerPrivacy">Datenschutz</a>
+        <a href="/keepersync/datenschutz.html" data-i18n="ks99">KeeperSync-Datenschutz</a>
+        <a href="/terms.html" data-i18n="footerTerms">Nutzungsbedingungen</a>
+        <a href="/cookies.html" data-i18n="footerCookies">Cookies</a>
+      </nav>
+    </footer>
+<script src="/keepersync/translations.js"></script><script src="/product-translations.js"></script><script src="/script.js?v=ecosystem"></script><script src="/navigation.js?v=ecosystem"></script>
 </body>
 </html>

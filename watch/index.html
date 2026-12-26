@@ -8,40 +8,56 @@
       content="Coder Watch: Apple-Watch-Erweiterung für Coder Phone mit Vorlagen-Sync, Live-Tagging am Handgelenk und XML-Export zurück zum iPhone."
     />
     <title>Coder Watch</title>
-    <link rel="icon" type="image/png" href="../assets/icons/coder-watch.png" />
+    <link rel="icon" type="image/png" href="../assets/icons/coder-watch.png?v=2" />
     <link rel="preload" href="../assets/watch/watch-live-spiel.png" as="image" />
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="/styles.css?v=ecosystem" />
   </head>
   <body data-page-title-key="watchPageTitle" data-meta-description-key="watchMetaDescription">
     <header class="site-header">
       <a class="brand" href="/" aria-label="Coder Startseite" data-i18n-attr="aria-label:brandAria">
-        <img class="brand-icon" src="../assets/icons/coder-macos.png" width="56" height="56" alt="" aria-hidden="true" />
-        <span class="brand-copy">
-          <span class="brand-kicker" data-i18n="brandKicker">Videoanalyse App</span>
-          <span class="brand-title">Coder</span>
-        </span>
+        <img class="brand-icon" src="/assets/icons/coder-macos.png?v=2" width="42" height="42" alt="" />
+        <span class="brand-title">Coder</span>
       </a>
       <nav class="main-nav" aria-label="Hauptnavigation" data-i18n-attr="aria-label:mainNavAria">
-        <a href="/performance/" data-i18n="navPerformance">Coder Performance</a>
+        <a href="/light/">Coder Light</a>
         <details class="nav-dropdown">
-          <summary><span data-i18n="navIOS">Coder für iOS</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+          <summary><span data-i18n="navProducts">Profi-Produkte</span><span class="nav-chevron" aria-hidden="true"></span></summary>
           <div class="nav-dropdown-panel">
-            <a href="/mobile/"><img src="/assets/icons/coder-mobile.png" width="36" height="36" alt="" /><span>Coder Mobile App<small>iPad</small></span></a>
-            <a href="/phone/"><img src="/assets/icons/coder-phone.png" width="36" height="36" alt="" /><span>Coder Phone App<small>iPhone</small></span></a>
-            <a href="/watch/"><img src="/assets/icons/coder-watch.png" width="36" height="36" alt="" /><span>Coder Watch<small>Apple Watch</small></span></a>
+            <a class="nav-overview" href="/produkte/">
+              <span data-i18n="navOverview">Alle Profi-Produkte</span><span aria-hidden="true">→</span>
+            </a>
+            <div class="nav-product-groups">
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupAnalysis">Analysieren &amp; annotieren</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/performance/"><img src="/assets/icons/coder-macos.png?v=2" width="36" height="36" alt="" /><span>Coder Performance Analytics<small>macOS</small></span></a>
+                <a href="/tracker/"><img src="/assets/icons/coder-tracker.png" width="36" height="36" alt="" /><span>Coder Tracker<small>macOS</small></span></a>
+              </details>
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupTagging">Live taggen</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/phone/"><img src="/assets/icons/coder-phone.png?v=2" width="36" height="36" alt="" /><span>Coder Phone<small>iPhone</small></span></a>
+                <a href="/mobile/"><img src="/assets/icons/coder-mobile.png?v=2" width="36" height="36" alt="" /><span>Coder Mobile<small>iPad</small></span></a>
+              </details>
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupReview">Ansehen &amp; präsentieren</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/view/"><img src="/assets/icons/coder-view.png" width="36" height="36" alt="" /><span>Coder View<small>macOS · iOS · Android</small></span></a>
+                <a href="/tv/"><img src="/assets/icons/codertv.png" width="36" height="36" alt="" /><span>CoderTV<small>Apple TV</small></span></a>
+              </details>
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupStreams">Streamen &amp; konvertieren</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/stream/"><img src="/assets/icons/coder-stream.png" width="36" height="36" alt="" /><span>Coder Stream<small>macOS</small></span></a>
+                <a href="/convert/"><img src="/assets/icons/coder-convert.png" width="36" height="36" alt="" /><span>Coder Convert<small>macOS</small></span></a>
+              </details>
+            </div>
           </div>
         </details>
-        <a href="/light/">Coder light</a>
-        <a href="/tv/">CoderTV</a>
-        <a href="/keepersync/">KeeperSync Studio</a>
-        <a href="/performance/#performance-store" data-i18n="navDownload">Download</a>
-        <a href="/performance/#performance-contact" data-i18n="navContact">Contact</a>
+        <a href="/downloads/" data-i18n="navDownloads">Downloads</a>
+        <a href="/#contact" data-i18n="navContact">Kontakt</a>
       </nav>
       <div class="language-switcher" aria-label="Sprache auswählen" data-i18n-attr="aria-label:languageAria">
-        <button class="language-option active" type="button" data-lang="de">DE</button>
-        <button class="language-option" type="button" data-lang="en">EN</button>
-        <button class="language-option" type="button" data-lang="fr">FR</button>
-        <button class="language-option" type="button" data-lang="es">ES</button>
+        <button class="language-option active" type="button" data-lang="de" aria-pressed="true">DE</button>
+        <button class="language-option" type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button class="language-option" type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button class="language-option" type="button" data-lang="es" aria-pressed="false">ES</button>
       </div>
     </header>
 
@@ -49,7 +65,7 @@
       <section class="section watch-hero-section" aria-labelledby="watch-title">
         <div class="watch-hero">
           <div class="mobile-copy">
-            <p class="eyebrow" data-i18n="watchEyebrow">Coder Watch</p>
+            <p class="eyebrow app-hero-label"><img src="/assets/icons/coder-watch.png?v=2" width="44" height="44" alt="" /><span data-i18n="watchEyebrow">Coder Watch</span></p>
             <h1 id="watch-title" data-i18n="watchTitle">Live-Tagging direkt am Handgelenk</h1>
             <p data-i18n="watchText">
               Coder Watch erweitert Coder Phone um schnelles Tagging auf der Apple Watch.
@@ -192,15 +208,18 @@
 
     <footer class="site-footer">
       <p data-i18n="footerCopyright">© 2026 Markus Marchner</p>
+      <nav aria-label="Weitere Tools" data-i18n-attr="aria-label:footerTools">
+        <a href="/keepersync/">KeeperSync Studio</a>
+      </nav>
       <nav aria-label="Rechtliches" data-i18n-attr="aria-label:legalAria">
-        <a href="../impressum.html" data-i18n="footerImprint">Impressum</a>
-        <a href="../datenschutz.html" data-i18n="footerPrivacy">Datenschutz</a>
-        <a href="../terms.html" data-i18n="footerTerms">Terms</a>
-        <a href="../cookies.html" data-i18n="footerCookies">Cookies</a>
+        <a href="/impressum.html" data-i18n="footerImprint">Impressum</a>
+        <a href="/datenschutz.html" data-i18n="footerPrivacy">Datenschutz</a>
+        <a href="/terms.html" data-i18n="footerTerms">Nutzungsbedingungen</a>
+        <a href="/cookies.html" data-i18n="footerCookies">Cookies</a>
       </nav>
     </footer>
 
-    <script src="../script.js"></script>
-    <script src="/navigation.js"></script>
+    <script src="/product-translations.js"></script><script src="/script.js?v=ecosystem"></script>
+    <script src="/navigation.js?v=ecosystem"></script>
   </body>
 </html>
