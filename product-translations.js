@@ -7,7 +7,7 @@ const productCopy = {
   groupAnalysis: ["Analysieren & annotieren", "Analyse & annotate", "Analyser et annoter", "Analizar y anotar"],
   groupTagging: ["Live taggen", "Tag live", "Coder en direct", "Etiquetar en directo"],
   groupReview: ["Ansehen & präsentieren", "Review & present", "Visualiser et présenter", "Revisar y presentar"],
-  groupStreams: ["Streamen & konvertieren", "Stream & convert", "Diffuser et convertir", "Transmitir y convertir"],
+  groupStreams: ["Streams & konvertieren", "Stream & convert", "Diffuser et convertir", "Transmitir y convertir"],
 
   homePageTitle: ["Coder – Sportvideoanalyse", "Coder – Sports video analysis", "Coder – Analyse vidéo sportive", "Coder – Análisis de vídeo deportivo"],
   homeMeta: [
