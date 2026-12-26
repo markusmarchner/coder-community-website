@@ -9,7 +9,7 @@
     />
     <title>Coder Phone App</title>
     <link rel="icon" type="image/png" href="../assets/icons/coder-phone.png?v=2" />
-    <link rel="stylesheet" href="/styles.css?v=ecosystem" />
+    <link rel="stylesheet" href="/styles.css?v=product-nav" />
   </head>
   <body data-page-title-key="phonePageTitle" data-meta-description-key="phoneMetaDescription">
     <header class="site-header">
@@ -18,17 +18,19 @@
         <span class="brand-title">Coder</span>
       </a>
       <nav class="main-nav" aria-label="Hauptnavigation" data-i18n-attr="aria-label:mainNavAria">
-        <a href="/light/">Coder Light</a>
+        <div class="nav-main-products">
+          <a href="/light/">Coder Light</a>
+          <a href="/performance/">Coder Performance Analytics</a>
+        </div>
         <details class="nav-dropdown">
-          <summary><span data-i18n="navProducts">Profi-Produkte</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+          <summary><span data-i18n="navProducts">Produktökosystem</span><span class="nav-chevron" aria-hidden="true"></span></summary>
           <div class="nav-dropdown-panel">
             <a class="nav-overview" href="/produkte/">
-              <span data-i18n="navOverview">Alle Profi-Produkte</span><span aria-hidden="true">→</span>
+              <span data-i18n="navOverview">Alle Apps im Ökosystem</span><span aria-hidden="true">→</span>
             </a>
             <div class="nav-product-groups">
               <details class="nav-product-group" open>
                 <summary><span data-i18n="groupAnalysis">Analysieren &amp; annotieren</span><span class="nav-chevron" aria-hidden="true"></span></summary>
-                <a href="/performance/"><img src="/assets/icons/coder-macos.png?v=2" width="36" height="36" alt="" /><span>Coder Performance Analytics<small>macOS</small></span></a>
                 <a href="/tracker/"><img src="/assets/icons/coder-tracker.png" width="36" height="36" alt="" /><span>Coder Tracker<small>macOS</small></span></a>
               </details>
               <details class="nav-product-group" open>
@@ -283,7 +285,7 @@
       </nav>
     </footer>
 
-    <script src="/product-translations.js"></script><script src="/script.js?v=ecosystem"></script>
+    <script src="/product-translations.js?v=product-nav"></script><script src="/script.js?v=ecosystem"></script>
     <script src="/navigation.js?v=ecosystem"></script>
   </body>
 </html>

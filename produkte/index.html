@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Wähle die Apps für deinen Workflow – von der Live-Erfassung bis zur Besprechung im Team." />
-    <title>Profi-Produkte | Coder</title>
+    <title>Produktökosystem | Coder</title>
     <link rel="icon" type="image/png" href="/assets/icons/coder-macos.png?v=2" />
-    <link rel="stylesheet" href="/styles.css?v=ecosystem" />
+    <link rel="stylesheet" href="/styles.css?v=product-nav" />
   </head>
   <body data-page-title-key="catalogPageTitle" data-meta-description-key="catalogIntro">
     <header class="site-header">
@@ -15,17 +15,19 @@
         <span class="brand-title">Coder</span>
       </a>
       <nav class="main-nav" aria-label="Hauptnavigation" data-i18n-attr="aria-label:mainNavAria">
-        <a href="/light/">Coder Light</a>
+        <div class="nav-main-products">
+          <a href="/light/">Coder Light</a>
+          <a href="/performance/">Coder Performance Analytics</a>
+        </div>
         <details class="nav-dropdown">
-          <summary><span data-i18n="navProducts">Profi-Produkte</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+          <summary><span data-i18n="navProducts">Produktökosystem</span><span class="nav-chevron" aria-hidden="true"></span></summary>
           <div class="nav-dropdown-panel">
             <a class="nav-overview" href="/produkte/">
-              <span data-i18n="navOverview">Alle Profi-Produkte</span><span aria-hidden="true">→</span>
+              <span data-i18n="navOverview">Alle Apps im Ökosystem</span><span aria-hidden="true">→</span>
             </a>
             <div class="nav-product-groups">
               <details class="nav-product-group" open>
                 <summary><span data-i18n="groupAnalysis">Analysieren &amp; annotieren</span><span class="nav-chevron" aria-hidden="true"></span></summary>
-                <a href="/performance/"><img src="/assets/icons/coder-macos.png?v=2" width="36" height="36" alt="" /><span>Coder Performance Analytics<small>macOS</small></span></a>
                 <a href="/tracker/"><img src="/assets/icons/coder-tracker.png" width="36" height="36" alt="" /><span>Coder Tracker<small>macOS</small></span></a>
               </details>
               <details class="nav-product-group" open>
@@ -59,22 +61,13 @@
 
     <main class="catalog-page" id="top">
       <section class="catalog-intro" aria-labelledby="catalog-title">
-        <h1 id="catalog-title" data-i18n="navProducts">Profi-Produkte</h1>
+        <h1 id="catalog-title" data-i18n="navProducts">Produktökosystem</h1>
         <p data-i18n="catalogIntro">Wähle die Apps für deinen Workflow – von der Live-Erfassung bis zur Besprechung im Team.</p>
       </section>
 
       <section class="catalog-shell catalog-group" aria-labelledby="analyse">
         <h2 id="analyse" data-i18n="groupAnalysis">Analysieren &amp; annotieren</h2>
         <div class="catalog-grid">
-          <a class="catalog-card" href="/performance/">
-            <img class="catalog-icon" src="/assets/icons/coder-macos.png?v=2" width="66" height="66" alt="" />
-            <div>
-              <h3>Coder Performance Analytics</h3>
-              <p class="catalog-platform">macOS</p>
-              <p data-i18n="performanceSummary">Video, Tagging, Datenanalyse und Präsentationen in einem Projekt.</p>
-            </div>
-            <span class="catalog-arrow" aria-hidden="true">→</span>
-          </a>
           <a class="catalog-card" href="/tracker/">
             <img class="catalog-icon" src="/assets/icons/coder-tracker.png" width="66" height="66" alt="" />
             <div>
@@ -172,7 +165,7 @@
         <a href="/cookies.html" data-i18n="footerCookies">Cookies</a>
       </nav>
     </footer>
-    <script src="/product-translations.js"></script>
+    <script src="/product-translations.js?v=product-nav"></script>
     <script src="/script.js?v=ecosystem"></script>
     <script src="/navigation.js?v=ecosystem"></script>
   </body>

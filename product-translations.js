@@ -1,7 +1,7 @@
 // Product catalog copy in DE, EN, FR and ES.
 const productCopy = {
-  navProducts: ["Profi-Produkte", "Pro products", "Produits pro", "Productos pro"],
-  navOverview: ["Alle Profi-Produkte", "All pro products", "Tous les produits pro", "Todos los productos pro"],
+  navProducts: ["Produktökosystem", "Product ecosystem", "Écosystème produit", "Ecosistema de productos"],
+  navOverview: ["Alle Apps im Ökosystem", "All ecosystem apps", "Toutes les apps de l’écosystème", "Todas las apps del ecosistema"],
   navDownloads: ["Downloads", "Downloads", "Téléchargements", "Descargas"],
   footerTools: ["Weitere Tools", "More tools", "Autres outils", "Más herramientas"],
   groupAnalysis: ["Analysieren & annotieren", "Analyse & annotate", "Analyser et annoter", "Analizar y anotar"],
@@ -30,7 +30,7 @@ const productCopy = {
     "Conecta el etiquetado en directo, el análisis de vídeo, la anotación y la presentación con apps para cada etapa.",
   ],
   homeLightAction: ["Coder Light entdecken", "Explore Coder Light", "Découvrir Coder Light", "Descubrir Coder Light"],
-  homeProAction: ["Profi-Produkte entdecken", "Explore pro products", "Découvrir les produits pro", "Descubrir los productos pro"],
+  homeProAction: ["Produktökosystem entdecken", "Explore the ecosystem", "Découvrir l’écosystème", "Descubrir el ecosistema"],
   homeContactText: [
     "Fragen zu einer App oder zum Einsatz im Verein? Schreib mir direkt.",
     "Questions about an app or using Coder at your club? Email me directly.",
@@ -39,7 +39,7 @@ const productCopy = {
   ],
   contactByEmail: ["E-Mail schreiben", "Send an email", "Envoyer un e-mail", "Enviar un correo"],
 
-  catalogPageTitle: ["Profi-Produkte | Coder", "Pro products | Coder", "Produits pro | Coder", "Productos pro | Coder"],
+  catalogPageTitle: ["Produktökosystem | Coder", "Product ecosystem | Coder", "Écosystème produit | Coder", "Ecosistema de productos | Coder"],
   catalogIntro: [
     "Wähle die Apps für deinen Workflow – von der Live-Erfassung bis zur Besprechung im Team.",
     "Choose the apps for your workflow, from live tagging to team review.",
@@ -74,12 +74,6 @@ const productCopy = {
   priceViewNote: ["Auf allen Plattformen", "Same price on all platforms", "Même prix sur toutes les plateformes", "Mismo precio en todas las plataformas"],
   pricePerformance: ["179,99 €", "€179.99", "179,99 €", "179,99 €"],
 
-  performanceSummary: [
-    "Video, Tagging, Datenanalyse und Präsentationen in einem Projekt.",
-    "Video, tagging, data analysis and presentations in one project.",
-    "Vidéo, codage, analyse des données et présentations dans un même projet.",
-    "Vídeo, etiquetado, análisis de datos y presentaciones en un mismo proyecto.",
-  ],
   phoneSummary: [
     "Szenen am Spielfeldrand live auf dem iPhone taggen. Mit Coder Watch am Handgelenk weiterarbeiten.",
     "Tag scenes live from the touchline on iPhone and keep tagging from your wrist with Coder Watch.",
