@@ -1455,7 +1455,7 @@ const lightTranslations = {
     "lightProjectsTitle": "Projekte gemeinsam nutzen",
     "lightProjectsText": "Öffne Projekte aus Coder Performance Analytics in Coder Light und arbeite innerhalb des Light-Funktionsumfangs weiter. Auch der Weg zurück in die Vollversion gehört zum Workflow.",
     "lightPanelsTitle": "Panels teilen",
-    "lightPanelsText": "Nutze gemeinsame Code- und Labelpanels: importieren, bearbeiten, exportieren und mit anderen im Team teilen. So bleibt eure Tagging-Struktur konsistent.",
+    "lightPanelsText": "Nutze gemeinsame Code- und Labelpanels: importieren, bearbeiten, exportieren und mit anderen im Team teilen. So bleibt die Tagging-Struktur in deinem Team konsistent.",
     "lightLimitTitle": "Maximal 2 Perspektiven",
     "lightLimitText": "Analysiere dein Projekt mit bis zu zwei Videoperspektiven. Die Projektkompatibilität erweitert nicht den Funktionsumfang: Funktionen der Vollversion sind nur dort verfügbar.",
     "lightTourTitle": "Vom ersten Tag zur Teambesprechung",

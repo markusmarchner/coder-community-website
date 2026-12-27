@@ -53,10 +53,10 @@ const productCopy = {
     "Coder View ofrece a los entrenadores una interfaz sencilla, adaptada a su trabajo diario. Abre proyectos existentes de Coder Performance Analytics y encuentra rápidamente las jugadas para una charla individual o una reunión de equipo.",
   ],
   homeStoryPlayer: [
-    "Auch Spieler sollen selbst aktiv werden können. Sie schauen ihre Aktionen an, markieren Szenen, zu denen sie Fragen haben, und bringen die Clips mit ins Gespräch. So können sie gemeinsam mit dem Trainerteam am konkreten Beispiel arbeiten.",
-    "Players can take the initiative too. They review their own play, mark clips they have questions about and bring them to the conversation. That gives players and coaches a concrete example to work through together.",
-    "Les joueurs peuvent aussi prendre l’initiative. Ils revoient leurs actions, repèrent les séquences qui soulèvent des questions et les apportent au débriefing. Les joueurs et le staff peuvent ainsi travailler ensemble sur un exemple concret.",
-    "Los jugadores también pueden tomar la iniciativa. Revisan sus acciones, marcan las jugadas que les generan dudas y llevan esos clips a la conversación. Así, jugadores y entrenadores pueden trabajar juntos sobre un ejemplo concreto.",
+    "Als Spieler kannst du deine Aktionen selbst anschauen, Szenen markieren, zu denen du Fragen hast, und die Clips mit ins Gespräch bringen. So kannst du mit deinem Trainerteam am konkreten Beispiel arbeiten.",
+    "As a player, you can review your own play, mark clips you have questions about and bring them to the conversation. That gives you and your coaches a concrete example to work through together.",
+    "En tant que joueur, tu peux revoir tes actions, repérer les séquences qui soulèvent des questions et les apporter au débriefing. Tu peux ainsi travailler avec ton staff sur un exemple concret.",
+    "Como jugador, puedes revisar tus acciones, marcar las jugadas que te generan dudas y llevar esos clips a la conversación. Así puedes trabajar con tu cuerpo técnico sobre un ejemplo concreto.",
   ],
   homeStoryViewLink: ["Coder View entdecken", "Explore Coder View", "Découvrir Coder View", "Descubrir Coder View"],
   homeStoryWorkflowAlt: [
