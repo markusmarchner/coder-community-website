@@ -2359,6 +2359,12 @@ h3 {
   box-shadow: 0 12px 26px rgba(42, 40, 36, .14);
 }
 
+.home-story-figure figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: .82rem;
+}
+
 .home-story-columns > section {
   padding-top: 20px;
   border-top: 1px solid var(--line);
@@ -2380,8 +2386,8 @@ h3 {
   border-color: var(--graphite);
 }
 
-.home-story-price-link small {
-  color: var(--muted);
+.home-story-price-link strong {
+  white-space: nowrap;
 }
 
 .home-story-resources {

@@ -47,10 +47,10 @@ const productCopy = {
   ],
   homeStoryWorkflowTitle: ["Vom Spielvideo zum Gespräch", "From match footage to feedback", "De la vidéo du match au débriefing", "Del vídeo del partido a la conversación"],
   homeStoryCoach: [
-    "Für Teambesprechungen oder Einzelgespräche müssen Trainer schnell die passenden Szenen finden. Deshalb haben wir die Oberfläche auf diesen Ablauf ausgerichtet. Du findest deine Szenen, stellst sie zusammen und kannst sie direkt besprechen.",
-    "For a team meeting or a one-to-one, coaches need to find the right clips quickly. That’s what we designed the interface around. Find your clips, put them together and review them with your players.",
-    "Pour un débriefing d’équipe ou un entretien individuel, les entraîneurs doivent trouver rapidement les bonnes séquences. Nous avons conçu l’interface autour de cet usage. Retrouve tes séquences, rassemble-les et visionne-les avec tes joueurs.",
-    "Para una reunión de equipo o una charla individual, los entrenadores necesitan encontrar pronto las jugadas adecuadas. Diseñamos la interfaz para ese trabajo. Encuentra las jugadas, agrúpalas y revísalas con tus jugadores.",
+    "Coder View bietet Trainern eine einfache Oberfläche, die auf ihren Alltag zugeschnitten ist. Du öffnest vorhandene Projekte aus Coder Performance Analytics und findest schnell die passenden Szenen für ein Einzelgespräch oder eine Teambesprechung.",
+    "Coder View gives coaches a simple interface tailored to their day-to-day work. Open existing projects from Coder Performance Analytics and quickly find the clips you need for a one-to-one or team review.",
+    "Coder View offre aux entraîneurs une interface simple, adaptée à leur travail quotidien. Ouvre des projets existants de Coder Performance Analytics et retrouve rapidement les séquences utiles pour un entretien individuel ou un débriefing d’équipe.",
+    "Coder View ofrece a los entrenadores una interfaz sencilla, adaptada a su trabajo diario. Abre proyectos existentes de Coder Performance Analytics y encuentra rápidamente las jugadas para una charla individual o una reunión de equipo.",
   ],
   homeStoryPlayer: [
     "Auch Spieler sollen selbst aktiv werden können. Sie schauen ihre Aktionen an, markieren Szenen, zu denen sie Fragen haben, und bringen die Clips mit ins Gespräch. So können sie gemeinsam mit dem Trainerteam am konkreten Beispiel arbeiten.",
@@ -58,17 +58,24 @@ const productCopy = {
     "Les joueurs peuvent aussi prendre l’initiative. Ils revoient leurs actions, repèrent les séquences qui soulèvent des questions et les apportent au débriefing. Les joueurs et le staff peuvent ainsi travailler ensemble sur un exemple concret.",
     "Los jugadores también pueden tomar la iniciativa. Revisan sus acciones, marcan las jugadas que les generan dudas y llevan esos clips a la conversación. Así, jugadores y entrenadores pueden trabajar juntos sobre un ejemplo concreto.",
   ],
+  homeStoryViewLink: ["Coder View entdecken", "Explore Coder View", "Découvrir Coder View", "Descubrir Coder View"],
   homeStoryWorkflowAlt: [
     "Spielvideo, markierte Szenen und Tagging-Panel in Coder Performance Analytics",
     "Match footage, tagged clips and a tagging panel in Coder Performance Analytics",
     "Vidéo de match, séquences codées et panneau de codage dans Coder Performance Analytics",
     "Vídeo del partido, jugadas marcadas y panel de etiquetado en Coder Performance Analytics",
   ],
+  homeStoryWorkflowCaption: [
+    "Ein Spielprojekt in Coder Performance Analytics",
+    "A match project in Coder Performance Analytics",
+    "Un projet de match dans Coder Performance Analytics",
+    "Un proyecto de partido en Coder Performance Analytics",
+  ],
   homeStoryLicense: [
-    "Uns war wichtig, dass sich auch Nachwuchstrainer Coder selbst leisten können, wenn ihr Verein keine Lizenz bereitstellt. Der einmalige Kauf schaltet alle Funktionen der gekauften Version dauerhaft frei.",
-    "We wanted youth coaches to be able to buy Coder themselves if their club doesn’t provide a licence. A one-time purchase unlocks all the features in the version you buy for ongoing use.",
-    "Nous voulions que les entraîneurs de jeunes puissent acheter Coder eux-mêmes si leur club ne fournit pas de licence. Un achat unique donne un accès durable à toutes les fonctionnalités de la version achetée.",
-    "Queríamos que los entrenadores de fútbol base pudieran comprar Coder por su cuenta si el club no les facilita una licencia. Un único pago da acceso permanente a todas las funciones de la versión adquirida.",
+    "Uns war wichtig, dass sich auch Nachwuchstrainer Coder Performance Analytics selbst leisten können, wenn ihr Verein keine Lizenz bereitstellt. Der einmalige Kauf schaltet alle Funktionen der gekauften Version dauerhaft frei.",
+    "We wanted youth coaches to be able to buy Coder Performance Analytics themselves if their club doesn’t provide a licence. A one-time purchase unlocks all the features in the version you buy for ongoing use.",
+    "Nous voulions que les entraîneurs de jeunes puissent acheter Coder Performance Analytics eux-mêmes si leur club ne fournit pas de licence. Un achat unique donne un accès durable à toutes les fonctionnalités de la version achetée.",
+    "Queríamos que los entrenadores de fútbol base pudieran comprar Coder Performance Analytics por su cuenta si el club no les facilita una licencia. Un único pago da acceso permanente a todas las funciones de la versión adquirida.",
   ],
   homeStoryMobile: [
     "Coder Phone und Coder Mobile sind kostenlos.",
