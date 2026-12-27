@@ -72,10 +72,10 @@ const productCopy = {
     "Un proyecto de partido en Coder Performance Analytics",
   ],
   homeStoryLicense: [
-    "Uns war wichtig, dass sich auch Nachwuchstrainer Coder Performance Analytics selbst leisten können, wenn ihr Verein keine Lizenz bereitstellt. Der einmalige Kauf schaltet alle Funktionen der gekauften Version dauerhaft frei.",
-    "We wanted youth coaches to be able to buy Coder Performance Analytics themselves if their club doesn’t provide a licence. A one-time purchase unlocks all the features in the version you buy for ongoing use.",
-    "Nous voulions que les entraîneurs de jeunes puissent acheter Coder Performance Analytics eux-mêmes si leur club ne fournit pas de licence. Un achat unique donne un accès durable à toutes les fonctionnalités de la version achetée.",
-    "Queríamos que los entrenadores de fútbol base pudieran comprar Coder Performance Analytics por su cuenta si el club no les facilita una licencia. Un único pago da acceso permanente a todas las funciones de la versión adquirida.",
+    "Uns war wichtig, dass du dir Coder Performance Analytics auch als Nachwuchstrainer selbst leisten kannst, wenn dein Verein keine Lizenz bereitstellt. Der einmalige Kauf schaltet alle Funktionen der gekauften Version dauerhaft frei.",
+    "We wanted you to be able to afford Coder Performance Analytics as a youth coach, even if your club doesn’t provide a licence. A one-time purchase unlocks all the features in the version you buy for ongoing use.",
+    "Nous voulions que tu puisses acheter Coder Performance Analytics en tant qu’entraîneur de jeunes, même si ton club ne fournit pas de licence. Un achat unique donne un accès durable à toutes les fonctionnalités de la version achetée.",
+    "Queríamos que pudieras comprar Coder Performance Analytics por tu cuenta como entrenador de fútbol base, incluso si tu club no te facilita una licencia. Un único pago da acceso permanente a todas las funciones de la versión adquirida.",
   ],
   homeStoryMobile: [
     "Coder Phone und Coder Mobile sind kostenlos.",
