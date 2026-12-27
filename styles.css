@@ -2281,6 +2281,215 @@ h3 {
   width: 106%;
 }
 
+.home-story {
+  margin-top: clamp(56px, 8vw, 100px);
+  padding-block: clamp(42px, 7vw, 92px);
+  border-block: 1px solid var(--line);
+  background: var(--bg);
+  scroll-margin-top: 70px;
+}
+
+.home-story > .catalog-shell {
+  display: grid;
+  gap: clamp(30px, 5vw, 62px);
+}
+
+.home-story-opening,
+.home-story-workflow,
+.home-story-columns,
+.home-story-resources {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 4vw, 52px);
+}
+
+.home-story-opening {
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  align-items: start;
+}
+
+.home-story-opening h2 {
+  max-width: 12ch;
+  font-size: clamp(2.45rem, 5.1vw, 4.65rem);
+  line-height: 1;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+
+.home-story p {
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.home-story-opening p {
+  margin: 0;
+  font-size: clamp(1.05rem, 1.65vw, 1.23rem);
+  line-height: 1.6;
+}
+
+.home-story h3 {
+  font-size: clamp(1.35rem, 2.4vw, 2rem);
+  line-height: 1.16;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+.home-story-workflow,
+.home-story-resources > section,
+.home-story-light {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.home-story-workflow {
+  align-items: center;
+  padding: clamp(20px, 3.25vw, 40px);
+}
+
+.home-story-figure {
+  margin: 0;
+}
+
+.home-story-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 26px rgba(42, 40, 36, .14);
+}
+
+.home-story-columns > section {
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.home-story-price-link {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin-top: 14px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.home-story-price-link:hover {
+  border-color: var(--graphite);
+}
+
+.home-story-price-link small {
+  color: var(--muted);
+}
+
+.home-story-resources {
+  gap: clamp(14px, 2.4vw, 28px);
+}
+
+.home-story-resources > section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(19px, 3vw, 32px);
+}
+
+.home-story-resources h3 {
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+}
+
+.home-story-resources p:last-of-type {
+  margin-bottom: 12px;
+}
+
+.home-story-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--graphite-dark);
+  font-weight: 700;
+}
+
+.home-story-link span:first-child {
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 4px;
+}
+
+.home-story-link:hover span:first-child {
+  text-decoration-color: currentColor;
+}
+
+.home-origin-link {
+  margin-top: 18px;
+}
+
+.home-story-resources .home-story-link {
+  margin-top: auto;
+}
+
+.home-story-light {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(15px, 3vw, 34px);
+  padding: clamp(20px, 3.5vw, 42px);
+  border-color: #c8d7d2;
+  background: #e5efeb;
+}
+
+.home-story-light-action {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+
+.home-story-light-action strong {
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 940px) {
+  .home-story-light {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .home-story-light-action {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 740px) {
+  .home-story-opening,
+  .home-story-workflow,
+  .home-story-columns,
+  .home-story-resources {
+    grid-template-columns: 1fr;
+  }
+
+  .home-story-opening h2 {
+    max-width: 17ch;
+  }
+}
+
+@media (max-width: 440px) {
+  .home-story-light {
+    grid-template-columns: 1fr;
+  }
+
+  .home-story-light .catalog-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .home-story-light-action {
+    grid-column: 1;
+  }
+}
+
 .catalog-contact {
   display: flex;
   justify-content: space-between;
