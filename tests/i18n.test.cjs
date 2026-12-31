@@ -109,3 +109,16 @@ for (const body of table.tBodies) {
 }
 comparison.window.close();
 console.log('PASS: Comparison groups, differences, translated filters and reset verified.');
+
+for (const page of ['index.html', 'light/index.html', 'performance/index.html']) {
+  const dom = load(page, 'de');
+  const doc = dom.window.document;
+  const trigger = doc.querySelector('#compare-link');
+  const preview = doc.querySelector(trigger.hash);
+  assert.equal(trigger.getAttribute('aria-controls'), preview.id);
+  assert.equal(preview.querySelector('a[href="#compare-link"]').hash, '#' + trigger.id);
+  assert.equal(preview.querySelector('a[href="/vergleich/"]').pathname, '/vergleich/');
+  assert.equal(preview.querySelectorAll('tbody tr').length, 6);
+  dom.window.close();
+}
+console.log('PASS: Comparison previews linked on the home page and both product pages.');

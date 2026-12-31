@@ -1822,6 +1822,11 @@ h3 {
     grid-template-columns: 1fr;
   }
 
+  .performance-page .mobile-compatibility {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+
   .viewer-copy {
     min-height: 220px;
   }

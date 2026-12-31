@@ -16,6 +16,45 @@ const productPrivacy = {
   'keepersync/index.html': '<a href="/keepersync/datenschutz.html" data-i18n="ks99">KeeperSync-Datenschutz</a>',
 };
 
+// Derive the short comparison from the published table so the values stay in sync.
+function comparisonPreview() {
+  const { JSDOM } = require('jsdom');
+  const source = fs.readFileSync(path.join(root, 'vergleich/index.html'), 'utf8');
+  const document = new JSDOM(source).window.document;
+  const table = document.querySelector('#comparison-table');
+  const products = [...table.tHead.querySelectorAll('th:has(a)')].map(th => th.outerHTML);
+  const features = ['compareAngles', 'compareCodes', 'compareSources', 'compareDashboard', 'compareMulti', 'compareClips'];
+  const rows = features.map(key => {
+    const row = table.querySelector(`th[scope="row"][data-i18n="${key}"]`).closest('tr');
+    const cells = [...row.querySelectorAll('th[scope="row"], td')];
+    return '            <tr>' + cells.map(cell => cell.outerHTML).join('') + '</tr>';
+  });
+  return `<!-- comparison preview -->
+      <section class="comparison compare-preview catalog-shell" id="funktionsvergleich" aria-labelledby="comparison-heading" tabindex="-1">
+        <header>
+          <h2 id="comparison-heading" data-i18n="compareHeading">Funktionen im Vergleich</h2>
+          <a class="home-story-link" href="#compare-link"><span data-i18n="compareClose">Einklappen</span><span aria-hidden="true">↑</span></a>
+        </header>
+        <table id="comparison-table" aria-labelledby="comparison-heading">
+          <thead>
+            <tr>
+              <th scope="col" class="feature" data-i18n="compareFeature">Funktion</th>
+              ${products.join('\n              ')}
+            </tr>
+          </thead>
+          <tbody>
+${rows.join('\n')}
+          </tbody>
+        </table>
+        <a class="home-story-link" href="/vergleich/"><span data-i18n="compareFull">Alle Funktionen vergleichen</span><span aria-hidden="true">→</span></a>
+      </section>
+      <!-- /comparison preview -->`;
+}
+
+const preview = comparisonPreview();
+const previewPages = new Set(['index.html', 'light/index.html', 'performance/index.html']);
+const previewPattern = /<!-- comparison preview -->[\s\S]*?<!-- \/comparison preview -->/;
+
 for (const page of pages) {
   const file = path.join(root, page);
   const original = fs.readFileSync(file, 'utf8');
@@ -26,7 +65,11 @@ for (const page of pages) {
   }
   const privacyLink = productPrivacy[page];
   const pageFooter = footer.replace(/<!-- product privacy -->\n/, privacyLink ? `        ${privacyLink}\n` : '');
-  const updated = original.replace(headerPattern, header).replace(footerPattern, pageFooter);
+  let updated = original.replace(headerPattern, header).replace(footerPattern, pageFooter);
+  if (previewPages.has(page)) {
+    if (!previewPattern.test(updated)) throw new Error(`Missing comparison preview in ${page}`);
+    updated = updated.replace(previewPattern, preview);
+  }
   if (updated === original) continue;
   if (check) {
     console.error(`${page} layout is out of date. Run npm run sync-layout.`);

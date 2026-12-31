@@ -329,7 +329,9 @@ const productCopy = {
   ],
   // Feature comparison
   compareLink: ["Funktionen vergleichen", "Compare features", "Comparer les fonctionnalités", "Comparar funciones"],
-  compareWithLight: ["Mit Coder Light vergleichen", "Compare with Coder Light", "Comparer avec Coder Light", "Comparar con Coder Light"],
+  compareShort: ["Funktionsvergleich", "Compare features", "Comparatif des fonctionnalités", "Comparativa de funciones"],
+  compareFull: ["Alle Funktionen vergleichen", "Compare all features", "Comparer toutes les fonctionnalités", "Comparar todas las funciones"],
+  compareClose: ["Einklappen", "Collapse", "Replier", "Plegar"],
   compareTitle: ["Coder Light und Coder Performance Analytics im Vergleich", "Compare Coder Light and Coder Performance Analytics", "Comparer Coder Light et Coder Performance Analytics", "Comparar Coder Light y Coder Performance Analytics"],
   compareHeading: ["Funktionen im Vergleich", "Compare features", "Comparatif des fonctionnalités", "Comparativa de funciones"],
   compareIntro: ["Mit beiden Mac-Apps kannst du Szenen markieren und deinem Team zeigen. Für Live-Aufnahmen, Statistiken und Präsentationen aus mehreren Spielen brauchst du Coder Performance Analytics.", "Both Mac apps let you tag clips and show them to your team. Choose Coder Performance Analytics to record live video, analyse statistics or combine matches in a presentation.", "Les deux apps Mac te permettent de coder des séquences et de les présenter à ton équipe. Pour enregistrer en direct, analyser les statistiques ou réunir plusieurs matchs dans une présentation, choisis Coder Performance Analytics.", "Con las dos apps para Mac puedes etiquetar jugadas y mostrárselas a tu equipo. Para grabar en directo, analizar estadísticas o combinar varios partidos en una presentación, elige Coder Performance Analytics."],

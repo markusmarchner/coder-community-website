@@ -298,3 +298,66 @@
   #comparison-table tr { break-inside: avoid; }
   .comparison .included, .comparison .unavailable { print-color-adjust: exact; }
 }
+
+/* Compact in-page comparison on the home page and the two Mac product pages. */
+.compare-trigger {
+  scroll-margin-top: 40vh;
+}
+
+.mobile-actions + .compare-trigger {
+  margin-top: 6px;
+  font-size: .95rem;
+}
+
+.light-next .mobile-actions {
+  align-items: center;
+  column-gap: 24px;
+}
+
+.compare-preview:not(:target) { display: none; }
+
+.compare-preview {
+  max-width: 960px;
+  scroll-margin-top: 88px;
+  margin-bottom: clamp(32px, 5vw, 64px);
+}
+
+.compare-preview > header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.compare-preview h2 {
+  font-size: clamp(1.35rem, 2.45vw, 2rem);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+}
+
+.compare-preview > header a {
+  flex: none;
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.compare-preview > a { margin-top: 8px; }
+
+.compare-preview #comparison-table thead { position: static; }
+.compare-preview #comparison-table .feature { width: 46%; }
+.compare-preview #comparison-table tbody :is(td, th) { padding-block: 9px; }
+
+@media (max-width: 1120px) {
+  .compare-preview { scroll-margin-top: 18px; }
+}
+
+@media (max-width: 960px) {
+  .compare-preview #comparison-table .feature { width: auto; }
+}
+
+@media (max-width: 680px) {
+  .compare-preview { width: calc(100% - 24px); }
+  .compare-preview > header a { font-size: .8rem; }
+  .compare-preview #comparison-table tbody :is(td, th) { padding-block: 7px; }
+}
