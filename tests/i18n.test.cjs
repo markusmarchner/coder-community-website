@@ -95,7 +95,7 @@ const diff = document.querySelector('#differences');
 const allRows = Array.from(table.querySelectorAll('tbody tr'));
 const visibleRows = () => Array.from(table.querySelectorAll('tbody:not([hidden]) tr:not([hidden])'));
 assert.equal(selector.options.length, table.tBodies.length + 1);
-assert.equal(visibleRows().length, 45);
+assert.equal(visibleRows().length, 50);
 const featureRow = key => table.querySelector(`[data-i18n="${key}"]`).closest('tr');
 function checkAvailability(key, light, analytics) {
   const cells = featureRow(key).querySelectorAll('td span');
@@ -104,20 +104,32 @@ function checkAvailability(key, light, analytics) {
     assert.equal(cell.className, cell.dataset.i18n === 'compareYes' ? 'included' : 'unavailable', key);
   }
 }
-for (const key of ['compareScore', 'compareBackup', 'compareKeys', 'compareGamepad']) {
+for (const key of ['compareScore', 'compareBackup', 'compareKeys', 'compareGamepad',
+  'compareColour', 'compareDrawingTools', 'compareKeying']) {
   checkAvailability(key, 'compareYes', 'compareYes');
 }
 for (const key of ['compareTodos', 'compareHighlights', 'compareControl', 'compareAnalysis',
   'compareBoards', 'compareLiveStats', 'compareHeatmap', 'comparePassNetwork', 'compareZones',
-  'compareReporting', 'compareWebDAV']) {
+  'compareReporting', 'compareWebDAV', 'compareWheels']) {
   checkAvailability(key, 'compareNo', 'compareYes');
+}
+for (const key of ['compare3D', 'compareTracking']) {
+  const row = featureRow(key);
+  assert.equal(row.parentElement.id, 'group-present');
+  const [light, analytics] = row.querySelectorAll('td');
+  assert.ok(light.querySelector('.unavailable[data-i18n="compareNo"]'));
+  assert.equal(analytics.querySelector('.included'), null);
+  const link = analytics.querySelector('a');
+  assert.equal(link.getAttribute('href'), '/tracker/#features');
+  assert.match(link.textContent, /Coder Tracker/);
+  assert.ok(link.querySelector('[data-i18n="compareRequiresTracker"]'));
 }
 assert.equal(featureRow('compareControl').parentElement.id, 'group-modules');
 assert.equal(featureRow('compareGamepad').parentElement.id, 'group-control');
 assert.deepEqual([...table.querySelectorAll('#group-stats strong')].map(el => el.dataset.i18n),
   ['compareLiveStats', 'compareHeatmap', 'comparePassNetwork', 'compareZones', 'compareReporting']);
 diff.click();
-assert.equal(visibleRows().length, 26);
+assert.equal(visibleRows().length, 29);
 for (const row of allRows) {
   const values = Array.from(row.querySelectorAll('td'), cell => cell.textContent);
   assert.equal(values.length, 2);

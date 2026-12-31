@@ -7,7 +7,7 @@
     <title>Coder Light und Coder Performance Analytics im Vergleich</title>
     <link rel="icon" type="image/png" href="/assets/icons/coder-macos.png?v=2" />
     <link rel="stylesheet" href="/styles.css?v=comparison" />
-    <link rel="stylesheet" href="/vergleich/comparison.css?v=compare-modules" />
+    <link rel="stylesheet" href="/vergleich/comparison.css?v=colour-tracker" />
   </head>
   <body data-page-title-key="compareTitle" data-meta-description-key="compareIntro">
     <header class="site-header">
@@ -87,7 +87,7 @@
           <thead>
             <tr>
               <th scope="col" class="group" data-i18n="compareGroup">Gruppe</th>
-              <th scope="col" class="feature"><span data-i18n="compareFeature">Funktion</span> <span id="feature-count" aria-live="polite">(45)</span></th>
+              <th scope="col" class="feature"><span data-i18n="compareFeature">Funktion</span> <span id="feature-count" aria-live="polite">(50)</span></th>
               <th scope="col">
                 <a href="/light/"><img src="/assets/light/icon.png?v=2" width="38" height="38" alt="" /><span>Coder Light</span></a>
               </th>
@@ -139,7 +139,7 @@
           </tbody>
           <tbody id="group-video">
             <tr>
-              <th scope="rowgroup" class="group" rowspan="6">
+              <th scope="rowgroup" class="group" rowspan="8">
                 <div>
                   <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm12 5 6-4v12l-6-4" /></svg>
                   <span data-i18n="compareGroupVideo">Video &amp; Live</span>
@@ -147,6 +147,22 @@
               </th>
               <th scope="row" data-i18n="compareImport">Videodateien importieren</th>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compareColour">Farbanpassungen</strong>
+                <span class="feature-detail" data-i18n="compareColourDetail">Farbton, Helligkeit, Kontrast, Gamma und Sättigung einstellen</span>
+              </th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compareWheels">Professionelle Farbräder</strong>
+                <span class="feature-detail" data-i18n="compareWheelsDetail">Farben mit Lift, Gamma, Gain und Offset fein abstimmen</span>
+              </th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
             </tr>
             <tr>
@@ -230,7 +246,7 @@
           </tbody>
           <tbody id="group-present">
             <tr>
-              <th scope="rowgroup" class="group" rowspan="6">
+              <th scope="rowgroup" class="group" rowspan="9">
                 <div>
                   <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 4h20M4 4v12h16V4M12 16v3m-4 3 4-3 4 3" /></svg>
                   <span data-i18n="compareGroupPresent">Präsentation</span>
@@ -246,9 +262,36 @@
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
             </tr>
             <tr>
-              <th scope="row" data-i18n="compareDrawing">Standbilder erstellen und darauf zeichnen</th>
+              <th scope="row">
+                <strong data-i18n="compareDrawingTools">Zeichenwerkzeuge</strong>
+                <span class="feature-detail" data-i18n="compareDrawing">Standbilder erstellen und darauf zeichnen</span>
+              </th>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compareKeying">Spielfeld-Keying</strong>
+                <span class="feature-detail" data-i18n="compareKeyingDetail">Spieler bleiben vor den Zeichnungen sichtbar.</span>
+              </th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compare3D">3D-Werkzeuge</strong>
+                <span class="feature-detail" data-i18n="compare3DDetail">Pfeile und Flächen an der Perspektive des Spielfelds ausrichten</span>
+              </th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><a class="tracker-required" href="/tracker/#features"><span data-i18n="compareRequiresTracker">Nur mit</span> <span>Coder Tracker</span></a></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compareTracking">Spielertracking (Beta)</strong>
+                <span class="feature-detail" data-i18n="compareTrackingDetail">Eine Markierung folgt dem Spieler im Video.</span>
+              </th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><a class="tracker-required" href="/tracker/#features"><span data-i18n="compareRequiresTracker">Nur mit</span> <span>Coder Tracker</span></a></td>
             </tr>
             <tr>
               <th scope="row" data-i18n="compareScreen">Auf einem zweiten Bildschirm präsentieren</th>
@@ -436,7 +479,7 @@
         <a href="/cookies.html" data-i18n="footerCookies">Cookies</a>
       </nav>
     </footer>
-    <script src="/product-translations.js?v=compare-modules"></script>
+    <script src="/product-translations.js?v=colour-tracker"></script>
     <script src="/script.js?v=ecosystem"></script>
     <script src="/navigation.js?v=ecosystem"></script>
     <script src="/vergleich/comparison.js"></script>
