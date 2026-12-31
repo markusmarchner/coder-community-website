@@ -95,11 +95,29 @@ const diff = document.querySelector('#differences');
 const allRows = Array.from(table.querySelectorAll('tbody tr'));
 const visibleRows = () => Array.from(table.querySelectorAll('tbody:not([hidden]) tr:not([hidden])'));
 assert.equal(selector.options.length, table.tBodies.length + 1);
-assert.equal(visibleRows().length, 39);
-const highlights = table.querySelector('[data-i18n="compareHighlights"]').closest('tr');
-assert.deepEqual([...highlights.querySelectorAll('td span')].map(cell => cell.dataset.i18n), ['compareNo', 'compareYes']);
+assert.equal(visibleRows().length, 45);
+const featureRow = key => table.querySelector(`[data-i18n="${key}"]`).closest('tr');
+function checkAvailability(key, light, analytics) {
+  const cells = featureRow(key).querySelectorAll('td span');
+  assert.deepEqual([...cells].map(cell => cell.dataset.i18n), [light, analytics], key);
+  for (const cell of cells) {
+    assert.equal(cell.className, cell.dataset.i18n === 'compareYes' ? 'included' : 'unavailable', key);
+  }
+}
+for (const key of ['compareScore', 'compareBackup', 'compareKeys', 'compareGamepad']) {
+  checkAvailability(key, 'compareYes', 'compareYes');
+}
+for (const key of ['compareTodos', 'compareHighlights', 'compareControl', 'compareAnalysis',
+  'compareBoards', 'compareLiveStats', 'compareHeatmap', 'comparePassNetwork', 'compareZones',
+  'compareReporting', 'compareWebDAV']) {
+  checkAvailability(key, 'compareNo', 'compareYes');
+}
+assert.equal(featureRow('compareControl').parentElement.id, 'group-modules');
+assert.equal(featureRow('compareGamepad').parentElement.id, 'group-control');
+assert.deepEqual([...table.querySelectorAll('#group-stats strong')].map(el => el.dataset.i18n),
+  ['compareLiveStats', 'compareHeatmap', 'comparePassNetwork', 'compareZones', 'compareReporting']);
 diff.click();
-assert.equal(visibleRows().length, 21);
+assert.equal(visibleRows().length, 26);
 for (const row of allRows) {
   const values = Array.from(row.querySelectorAll('td'), cell => cell.textContent);
   assert.equal(values.length, 2);

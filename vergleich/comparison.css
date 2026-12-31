@@ -192,6 +192,14 @@
   font-weight: 500;
 }
 
+#comparison-table .feature-detail {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: .94em;
+  font-weight: 400;
+}
+
 #comparison-table tbody td {
   border-left: 1px solid #f1f0ec;
   text-align: center;

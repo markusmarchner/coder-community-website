@@ -7,7 +7,7 @@
     <title>Coder Light und Coder Performance Analytics im Vergleich</title>
     <link rel="icon" type="image/png" href="/assets/icons/coder-macos.png?v=2" />
     <link rel="stylesheet" href="/styles.css?v=comparison" />
-    <link rel="stylesheet" href="/vergleich/comparison.css?v=group-filter" />
+    <link rel="stylesheet" href="/vergleich/comparison.css?v=compare-modules" />
   </head>
   <body data-page-title-key="compareTitle" data-meta-description-key="compareIntro">
     <header class="site-header">
@@ -87,7 +87,7 @@
           <thead>
             <tr>
               <th scope="col" class="group" data-i18n="compareGroup">Gruppe</th>
-              <th scope="col" class="feature"><span data-i18n="compareFeature">Funktion</span> <span id="feature-count" aria-live="polite">(39)</span></th>
+              <th scope="col" class="feature"><span data-i18n="compareFeature">Funktion</span> <span id="feature-count" aria-live="polite">(45)</span></th>
               <th scope="col">
                 <a href="/light/"><img src="/assets/light/icon.png?v=2" width="38" height="38" alt="" /><span>Coder Light</span></a>
               </th>
@@ -98,7 +98,7 @@
           </thead>
           <tbody id="group-projects">
             <tr>
-              <th scope="rowgroup" class="group" rowspan="5">
+              <th scope="rowgroup" class="group" rowspan="6">
                 <div>
                   <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Zm0 2h18" /></svg>
                   <span data-i18n="compareGroupProjects">Projekte</span>
@@ -120,6 +120,14 @@
             </tr>
             <tr>
               <th scope="row" data-i18n="compareTasks">Fehlende Projektangaben und Dateien anzeigen</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compareTodos">To-do-Verwaltung</strong>
+                <span class="feature-detail" data-i18n="compareTodosDetail">Aufgaben mit Fristen und Erinnerungen planen</span>
+              </th>
               <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
             </tr>
@@ -169,7 +177,7 @@
           </tbody>
           <tbody id="group-tagging">
             <tr>
-              <th scope="rowgroup" class="group" rowspan="8">
+              <th scope="rowgroup" class="group" rowspan="9">
                 <div>
                   <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 4a1 1 0 0 1 1-1h8l10 10-9 9L3 12ZM8 7a1 1 0 1 1 0 2 1 1 0 1 1 0-2Z" /></svg>
                   <span data-i18n="compareGroupTagging">Tagging &amp; Panels</span>
@@ -214,38 +222,15 @@
               <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
             </tr>
-          </tbody>
-          <tbody id="group-analysis">
             <tr>
-              <th scope="rowgroup" class="group" rowspan="4">
-                <div>
-                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 3v17h18M8 16v-5m5 5V5m5 11V9" /></svg>
-                  <span data-i18n="compareGroupAnalysis">Auswertung</span>
-                </div>
-              </th>
               <th scope="row" data-i18n="compareList">Szenen als Tabelle bearbeiten (Lister)</th>
-              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
-              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
-            </tr>
-            <tr>
-              <th scope="row" data-i18n="compareStats">Statistiken im eigenen Fenster anzeigen</th>
-              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
-              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
-            </tr>
-            <tr>
-              <th scope="row" data-i18n="compareDashboard">Eigene Kennzahlen und Dashboards erstellen</th>
-              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
-              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
-            </tr>
-            <tr>
-              <th scope="row" data-i18n="compareHighlights">Szenen im separaten Highlights-Modul sammeln</th>
               <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
             </tr>
           </tbody>
           <tbody id="group-present">
             <tr>
-              <th scope="rowgroup" class="group" rowspan="7">
+              <th scope="rowgroup" class="group" rowspan="6">
                 <div>
                   <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 4h20M4 4v12h16V4M12 16v3m-4 3 4-3 4 3" /></svg>
                   <span data-i18n="compareGroupPresent">Präsentation</span>
@@ -280,8 +265,91 @@
               <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
             </tr>
+          </tbody>
+          <tbody id="group-modules">
             <tr>
-              <th scope="row" data-i18n="compareBoards">Eigenständige Clipboards anlegen</th>
+              <th scope="rowgroup" class="group" rowspan="4">
+                <div>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></svg>
+                  <span data-i18n="compareGroupModules">Weitere Module</span>
+                </div>
+              </th>
+              <th scope="row">
+                <strong data-i18n="compareHighlights">Highlights</strong>
+                <span class="feature-detail" data-i18n="compareHighlightsDetail">Szenen sammeln, filtern und als Video exportieren</span>
+              </th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compareBoards">Clipboards</strong>
+                <span class="feature-detail" data-i18n="compareBoardsDetail">Eigene Szenensammlungen als Clipboards speichern</span>
+              </th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compareControl">Steuerung</strong>
+                <span class="feature-detail" data-i18n="compareControlDetail">Dashboards für Spieler, Teams und Trainer auswerten</span>
+              </th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compareAnalysis">Analyse</strong>
+                <span class="feature-detail" data-i18n="compareAnalysisDetail">Eigene Kennzahlen und Dashboards erstellen</span>
+              </th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+          </tbody>
+          <tbody id="group-stats">
+            <tr>
+              <th scope="rowgroup" class="group" rowspan="5">
+                <div>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 3v17h18M8 16v-5m5 5V5m5 11V9" /></svg>
+                  <span data-i18n="compareGroupStats">Statistikfenster</span>
+                </div>
+              </th>
+              <th scope="row">
+                <strong data-i18n="compareLiveStats">Live Stats</strong>
+                <span class="feature-detail" data-i18n="compareLiveStatsDetail">Kennzahlen beim Taggen live verfolgen</span>
+              </th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compareHeatmap">Heatmap</strong>
+                <span class="feature-detail" data-i18n="compareHeatmapDetail">Sehen, wo sich Aktionen auf dem Spielfeld häufen</span>
+              </th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="comparePassNetwork">Passnetzwerk</strong>
+                <span class="feature-detail" data-i18n="comparePassNetworkDetail">Pässe zwischen Spielern visualisieren</span>
+              </th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compareZones">Zonen</strong>
+                <span class="feature-detail" data-i18n="compareZonesDetail">Aktionen nach Spielfeldzonen auswerten</span>
+              </th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row">
+                <strong data-i18n="compareReporting">Reporting</strong>
+                <span class="feature-detail" data-i18n="compareReportingDetail">Berichte mit eigenen Vorlagen erstellen und als PDF exportieren</span>
+              </th>
               <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
             </tr>
@@ -291,7 +359,7 @@
               <th scope="rowgroup" class="group" rowspan="3">
                 <div>
                   <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 7h3m4 0h11M3 17h11m4 0h3M6 7a2 2 0 1 0 4 0 2 2 0 1 0-4 0m8 10a2 2 0 1 0 4 0 2 2 0 1 0-4 0" /></svg>
-                  <span data-i18n="compareGroupControl">Steuerung</span>
+                  <span data-i18n="compareGroupControl">Bedienung</span>
                 </div>
               </th>
               <th scope="row" data-i18n="compareKeys">Tastenkürzel anpassen</th>
@@ -314,7 +382,7 @@
               <th scope="rowgroup" class="group" rowspan="6">
                 <div>
                   <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7" /></svg>
-                  <span data-i18n="compareGroupExport">Export &amp; Sicherung</span>
+                  <span data-i18n="compareGroupExport">Export &amp; Backup</span>
                 </div>
               </th>
               <th scope="row" data-i18n="compareXml">Szenen als Sportscode-XML importieren und exportieren</th>
@@ -333,11 +401,11 @@
             </tr>
             <tr>
               <th scope="row" data-i18n="compareScore">Spielstand beim Szenenexport einblenden</th>
-              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
             </tr>
             <tr>
-              <th scope="row" data-i18n="compareBackup">Lokale Sicherungskopien erstellen</th>
+              <th scope="row" data-i18n="compareBackup">Lokale Backups erstellen und wiederherstellen</th>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
               <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
             </tr>
@@ -368,7 +436,7 @@
         <a href="/cookies.html" data-i18n="footerCookies">Cookies</a>
       </nav>
     </footer>
-    <script src="/product-translations.js?v=comparison"></script>
+    <script src="/product-translations.js?v=compare-modules"></script>
     <script src="/script.js?v=ecosystem"></script>
     <script src="/navigation.js?v=ecosystem"></script>
     <script src="/vergleich/comparison.js"></script>
