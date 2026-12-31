@@ -131,12 +131,10 @@ console.log('PASS: Comparison groups, differences, translated filters and reset 
 for (const page of ['index.html', 'light/index.html', 'performance/index.html']) {
   const dom = load(page, 'de');
   const doc = dom.window.document;
-  const trigger = doc.querySelector('#compare-link');
-  const preview = doc.querySelector(trigger.hash);
-  assert.equal(trigger.getAttribute('aria-controls'), preview.id);
-  assert.equal(preview.querySelector('a[href="#compare-link"]').hash, '#' + trigger.id);
-  assert.equal(preview.querySelector('a[href="/vergleich/"]').pathname, '/vergleich/');
-  assert.equal(preview.querySelectorAll('tbody tr').length, 6);
+  const link = doc.querySelector('[data-i18n="compareShort"]').closest('a');
+  assert.equal(link.getAttribute('href'), '/vergleich/', page);
+  assert.equal(link.hasAttribute('aria-controls'), false, page);
+  assert.equal(doc.querySelector('#funktionsvergleich, #comparison-table'), null, page);
   dom.window.close();
 }
-console.log('PASS: Comparison previews linked on the home page and both product pages.');
+console.log('PASS: Home and both product pages link directly to the full comparison.');
