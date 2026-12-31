@@ -40,10 +40,10 @@ const productCopy = {
 
   homeStoryTitle: ["Wie Coder entstanden ist", "How Coder came to be", "Comment Coder est né", "Cómo nació Coder"],
   homeStoryOrigin: [
-    "Ich bin Markus. Gemeinsam mit zwei befreundeten Softwareentwicklern habe ich Coder aus meiner Arbeit in einem Bundesliga-Nachwuchsleistungszentrum heraus entwickelt. Dort habe ich erlebt, wie der Zugang zur Videoanalyse an den Lizenzkosten hing. In manchen Trainerteams konnten nur einzelne Personen mit der Software arbeiten. Wir wollten Videoanalyse auch für die Trainer und Spieler zugänglich machen, die sie im Alltag brauchen.",
-    "I’m Markus. I developed Coder with two friends who are software developers, drawing on my work at a Bundesliga youth academy. I saw how licence costs limited access to video analysis there. In some coaching teams, only a few people could use the software. We wanted to make video analysis accessible to the coaches and players who need it every day.",
-    "Je m’appelle Markus. J’ai développé Coder avec deux amis développeurs en m’appuyant sur mon expérience dans un centre de formation de Bundesliga. J’y ai vu à quel point le coût des licences limitait l’accès à l’analyse vidéo. Dans certains staffs, seules quelques personnes pouvaient utiliser le logiciel. Nous voulions rendre l’analyse vidéo accessible aux entraîneurs et aux joueurs qui en ont besoin au quotidien.",
-    "Soy Markus. Desarrollé Coder con dos amigos que se dedican al desarrollo de software, a partir de mi trabajo en una academia juvenil de la Bundesliga. Allí vi cómo el coste de las licencias limitaba el acceso al análisis de vídeo. En algunos cuerpos técnicos solo unas pocas personas podían usar el software. Queríamos que los entrenadores y jugadores que lo necesitan a diario pudieran acceder al análisis de vídeo.",
+    "Wir wollten die Abläufe in der Video- und Datenanalyse verbessern und eine professionelle Lösung schaffen, die sich jeder leisten kann – auch im Amateursport. In Coder stecken über 12 Jahre Erfahrung aus unserer Arbeit im Nachwuchsleistungszentrum.",
+    "We wanted to improve how we analyse video and data and build a professional tool everyone could afford, including amateur clubs. Coder draws on more than 12 years of experience working at a youth academy.",
+    "Nous voulions améliorer nos méthodes d’analyse vidéo et de données et créer un outil professionnel à la portée de tous, y compris dans le sport amateur. Coder est le fruit de plus de 12 ans de travail dans un centre de formation.",
+    "Queríamos mejorar nuestra forma de analizar vídeos y datos y crear una herramienta profesional al alcance de todos, también en el deporte amateur. Coder es fruto de más de 12 años de trabajo en un centro de formación de jóvenes deportistas.",
   ],
   homeStoryWorkflowTitle: ["Vom Spielvideo zum Gespräch", "From match footage to feedback", "De la vidéo du match au débriefing", "Del vídeo del partido a la conversación"],
   homeStoryCoach: [
