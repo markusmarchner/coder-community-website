@@ -429,6 +429,13 @@ const productCopy = {
     "Abrir archivos XML en Coder Light y Coder Performance Analytics",
   ],
   compareXml: ["Szenen als Sportscode-XML importieren und exportieren", "Import and export clips as Sportscode XML", "Importer et exporter des séquences au format XML Sportscode", "Importar y exportar jugadas en XML de Sportscode"],
+  compareAdvancedXml: ["Advanced XML Export", "Advanced XML Export", "Export XML avancé", "Exportación XML avanzada"],
+  compareAdvancedXmlDetail: [
+    "Match-ID, Spieler-IDs und Realzeitstempel (UTC)",
+    "Match ID, player IDs and real-world timestamps (UTC)",
+    "Identifiant du match, identifiants des joueurs et horodatages en temps réel (UTC)",
+    "ID del partido, IDs de los jugadores y marcas de tiempo real (UTC)",
+  ],
   compareClips: ["Einzelne Clips als MP4 exportieren", "Export individual clips as MP4 files", "Exporter chaque séquence en MP4", "Exportar clips individuales en MP4"],
   comparePresentation: ["Präsentationen als Video exportieren", "Export presentations as videos", "Exporter les présentations en vidéo", "Exportar presentaciones como vídeo"],
   compareScore: ["Spielstand beim Szenenexport einblenden", "Include the score in exported clips", "Afficher le score dans les séquences exportées", "Incluir el marcador en los clips exportados"],

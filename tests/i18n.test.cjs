@@ -95,7 +95,7 @@ const diff = document.querySelector('#differences');
 const allRows = Array.from(table.querySelectorAll('tbody tr'));
 const visibleRows = () => Array.from(table.querySelectorAll('tbody:not([hidden]) tr:not([hidden])'));
 assert.equal(selector.options.length, table.tBodies.length + 1);
-assert.equal(visibleRows().length, 51);
+assert.equal(visibleRows().length, 52);
 const featureRow = key => table.querySelector(`[data-i18n="${key}"]`).closest('tr');
 function checkAvailability(key, light, analytics) {
   const cells = featureRow(key).querySelectorAll('td span');
@@ -110,7 +110,7 @@ for (const key of ['compareScore', 'compareBackup', 'compareKeys', 'compareGamep
 }
 for (const key of ['compareTodos', 'compareHighlights', 'compareControl', 'compareAnalysis',
   'compareBoards', 'compareLiveStats', 'compareHeatmap', 'comparePassNetwork', 'compareZones',
-  'compareReporting', 'compareWebDAV', 'compareWheels']) {
+  'compareReporting', 'compareAdvancedXml', 'compareWebDAV', 'compareWheels']) {
   checkAvailability(key, 'compareNo', 'compareYes');
 }
 for (const key of ['compare3D', 'compareTracking']) {
@@ -127,13 +127,15 @@ for (const key of ['compare3D', 'compareTracking']) {
 assert.equal(featureRow('compareControl').parentElement.id, 'group-modules');
 assert.equal(featureRow('compareMobileXml').parentElement.id, 'group-export');
 assert.match(featureRow('compareMobileXml').textContent, /XML.*Coder Phone.*Coder Mobile/);
+assert.equal(featureRow('compareAdvancedXml').previousElementSibling, featureRow('compareXml'));
+assert.match(featureRow('compareAdvancedXml').textContent, /Match-ID.*Spieler-IDs.*Realzeitstempel.*UTC/);
 assert.equal(featureRow('compareGamepad').parentElement.id, 'group-control');
 assert.deepEqual([...table.querySelectorAll('#group-stats strong')].map(el => el.dataset.i18n),
   ['compareLiveStats', 'compareHeatmap', 'comparePassNetwork', 'compareZones', 'compareReporting']);
 const statsNote = table.querySelector('#group-stats [scope="rowgroup"] [data-i18n="compareScenesText"]');
 assert.match(statsNote.textContent, /jeder Statistik und jedem KPI/);
 diff.click();
-assert.equal(visibleRows().length, 29);
+assert.equal(visibleRows().length, 30);
 for (const row of allRows) {
   const values = Array.from(row.querySelectorAll('td'), cell => cell.textContent);
   assert.equal(values.length, 2);
