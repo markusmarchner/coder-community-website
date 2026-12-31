@@ -128,6 +128,8 @@ assert.equal(featureRow('compareControl').parentElement.id, 'group-modules');
 assert.equal(featureRow('compareGamepad').parentElement.id, 'group-control');
 assert.deepEqual([...table.querySelectorAll('#group-stats strong')].map(el => el.dataset.i18n),
   ['compareLiveStats', 'compareHeatmap', 'comparePassNetwork', 'compareZones', 'compareReporting']);
+const statsNote = table.querySelector('#group-stats [scope="rowgroup"] [data-i18n="compareScenesText"]');
+assert.match(statsNote.textContent, /jeder Statistik und jedem KPI/);
 diff.click();
 assert.equal(visibleRows().length, 29);
 for (const row of allRows) {
@@ -141,6 +143,10 @@ for (const body of table.tBodies) {
   const visible = visibleRows();
   assert.ok(visible.length && visible.every(row => row.parentElement === body));
   const heading = visible[0].querySelector('th[scope="rowgroup"]');
+  if (body.id === 'group-stats') {
+    assert.ok(heading.contains(statsNote));
+    assert.equal(visible.length, 5);
+  }
   assert.equal(heading.rowSpan, visible.length);
   assert.equal(document.querySelector('#feature-count').textContent, '(' + visible.length + ')');
   for (const language of languages) {

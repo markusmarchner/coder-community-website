@@ -177,6 +177,35 @@
   gap: 10px;
 }
 
+#comparison-table tbody {
+  scroll-margin-top: 116px;
+}
+
+@media (min-width: 1121px) {
+  #comparison-table tbody { scroll-margin-top: calc(var(--header-offset, 66px) + 90px); }
+}
+
+.stats-scenes {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-left: 3px solid #236657;
+  border-radius: 0 8px 8px 0;
+  background: #e8f5f0;
+  color: #23483f;
+  font-size: .9rem;
+  font-weight: 450;
+  letter-spacing: normal;
+  hyphens: manual;
+  text-wrap: pretty;
+}
+
+.stats-scenes-title {
+  display: block;
+  margin-bottom: 3px;
+  color: #176557;
+  font-weight: 700;
+}
+
 #comparison-table svg {
   flex: none;
   margin-top: 1px;

@@ -399,6 +399,13 @@ const productCopy = {
   compareAnalysis: ["Analyse", "Analysis", "Analyse", "Análisis"],
   compareAnalysisDetail: ["Eigene Kennzahlen und Dashboards erstellen", "Create custom metrics and dashboards", "Créer des indicateurs et des tableaux de bord", "Crear métricas y paneles de análisis"],
   compareGroupStats: ["Statistikfenster", "Statistics window", "Fenêtre de statistiques", "Ventana de estadísticas"],
+  compareScenesTitle: ["Direkt zum Video", "Straight to the video", "Accès direct à la vidéo", "Acceso directo al vídeo"],
+  compareScenesText: [
+    "Von jeder Statistik und jedem KPI gelangst du zu den passenden Spielszenen.",
+    "Open the matching video clips directly from any statistic or KPI.",
+    "Chaque statistique et chaque KPI te donnent directement accès aux séquences vidéo correspondantes.",
+    "Desde cualquier estadística o KPI puedes abrir directamente las jugadas correspondientes en vídeo.",
+  ],
   compareLiveStats: ["Live Stats", "Live stats", "Stats live", "Stats en vivo"],
   compareLiveStatsDetail: ["Kennzahlen beim Taggen live verfolgen", "Track metrics in real time while tagging", "Suivre les indicateurs en direct pendant le codage", "Seguir métricas en directo al etiquetar jugadas"],
   compareHeatmap: ["Heatmap", "Heatmap", "Carte de chaleur", "Mapa de calor"],
