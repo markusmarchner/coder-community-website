@@ -6,7 +6,7 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '..');
 const languages = ['de', 'en', 'fr', 'es'];
-const pages = ['tv/index.html', 'tv/datenschutz.html', 'index.html', 'produkte/index.html', 'downloads/index.html', 'tracker/index.html', 'view/index.html', 'stream/index.html', 'convert/index.html', 'performance/index.html', 'mobile/index.html', 'phone/index.html', 'watch/index.html', 'light/index.html', 'keepersync/index.html', 'impressum.html', 'datenschutz.html', 'terms.html', 'cookies.html', 'light/privacy.html', 'keepersync/datenschutz.html'];
+const pages = ['tv/index.html', 'tv/datenschutz.html', 'index.html', 'vergleich/index.html', 'produkte/index.html', 'downloads/index.html', 'tracker/index.html', 'view/index.html', 'stream/index.html', 'convert/index.html', 'performance/index.html', 'mobile/index.html', 'phone/index.html', 'watch/index.html', 'light/index.html', 'keepersync/index.html', 'impressum.html', 'datenschutz.html', 'terms.html', 'cookies.html', 'light/privacy.html', 'keepersync/datenschutz.html'];
 function load(page, language, blockedStorage = false, hash = '') {
   const dom = new JSDOM(fs.readFileSync(path.join(root, page), 'utf8'), { url: `https://coderapp.app/${page}${hash}`, runScripts: 'outside-only' });
   const { window } = dom;
@@ -70,3 +70,42 @@ for (const page of ['tv/datenschutz.html', 'light/privacy.html', 'keepersync/dat
   dom.window.close();
 }
 console.log(`PASS: ${pages.length} pages × 4 languages × normal/blocked storage = ${cases} language checks; privacy deep links verified.`);
+
+const comparison = load('vergleich/index.html', 'de');
+const { document, Event } = comparison.window;
+const table = document.querySelector('#comparison-table');
+const selector = document.querySelector('#group-filter');
+const diff = document.querySelector('#differences');
+const allRows = Array.from(table.querySelectorAll('tbody tr'));
+const visibleRows = () => Array.from(table.querySelectorAll('tbody:not([hidden]) tr:not([hidden])'));
+assert.equal(selector.options.length, table.tBodies.length + 1);
+assert.equal(visibleRows().length, 39);
+diff.click();
+assert.equal(visibleRows().length, 21);
+for (const row of allRows) {
+  const values = Array.from(row.querySelectorAll('td'), cell => cell.textContent);
+  assert.equal(values.length, 2);
+  assert.equal(row.hidden, values[0] === values[1]);
+}
+for (const body of table.tBodies) {
+  selector.value = body.id;
+  selector.dispatchEvent(new Event('change'));
+  const visible = visibleRows();
+  assert.ok(visible.length && visible.every(row => row.parentElement === body));
+  const heading = visible[0].querySelector('th[scope="rowgroup"]');
+  assert.equal(heading.rowSpan, visible.length);
+  assert.equal(document.querySelector('#feature-count').textContent, '(' + visible.length + ')');
+  for (const language of languages) {
+    document.querySelector(`[data-lang="${language}"]`).click();
+    assert.equal(selector.selectedOptions[0].textContent, heading.querySelector('span').textContent);
+  }
+}
+selector.value = '';
+selector.dispatchEvent(new Event('change'));
+diff.click();
+assert.deepEqual(visibleRows(), allRows);
+for (const body of table.tBodies) {
+  assert.equal(body.rows[0].cells[0].rowSpan, body.rows.length);
+}
+comparison.window.close();
+console.log('PASS: Comparison groups, differences, translated filters and reset verified.');

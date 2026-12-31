@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Mit beiden Mac-Apps kannst du Szenen markieren und deinem Team zeigen. Für Live-Aufnahmen, Statistiken und Präsentationen aus mehreren Spielen brauchst du Coder Performance Analytics." />
+    <title>Coder Light und Coder Performance Analytics im Vergleich</title>
+    <link rel="icon" type="image/png" href="/assets/icons/coder-macos.png?v=2" />
+    <link rel="stylesheet" href="/styles.css?v=comparison" />
+    <link rel="stylesheet" href="/vergleich/comparison.css" />
+  </head>
+  <body data-page-title-key="compareTitle" data-meta-description-key="compareIntro">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Coder Startseite" data-i18n-attr="aria-label:brandAria">
+        <img class="brand-icon" src="/assets/icons/coder-macos.png?v=2" width="42" height="42" alt="" />
+        <span class="brand-title">Coder</span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation" data-i18n-attr="aria-label:mainNavAria">
+        <div class="nav-main-products">
+          <a href="/light/">Coder Light</a>
+          <a href="/performance/">Coder Performance Analytics</a>
+        </div>
+        <details class="nav-dropdown">
+          <summary><span data-i18n="navProducts">Produktökosystem</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+          <div class="nav-dropdown-panel">
+            <a class="nav-overview" href="/produkte/">
+              <span data-i18n="navOverview">Alle Apps im Ökosystem</span><span aria-hidden="true">→</span>
+            </a>
+            <div class="nav-product-groups">
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupTelestration">Telestration</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/tracker/"><img src="/assets/icons/coder-tracker.png" width="36" height="36" alt="" /><span>Coder Tracker<small>macOS</small></span></a>
+              </details>
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupTagging">Live taggen</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/phone/"><img src="/assets/icons/coder-phone.png?v=2" width="36" height="36" alt="" /><span>Coder Phone<small>iPhone</small></span></a>
+                <a href="/mobile/"><img src="/assets/icons/coder-mobile.png?v=2" width="36" height="36" alt="" /><span>Coder Mobile<small>iPad</small></span></a>
+              </details>
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupReview">Ansehen &amp; präsentieren</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/view/"><img src="/assets/icons/coder-view.png" width="36" height="36" alt="" /><span>Coder View<small>macOS · iOS · Android</small></span></a>
+                <a href="/tv/"><img src="/assets/icons/codertv.png" width="36" height="36" alt="" /><span>CoderTV<small>Apple TV</small></span></a>
+              </details>
+              <details class="nav-product-group" open>
+                <summary><span data-i18n="groupStreams">Streams &amp; konvertieren</span><span class="nav-chevron" aria-hidden="true"></span></summary>
+                <a href="/stream/"><img src="/assets/icons/coder-stream.png" width="36" height="36" alt="" /><span>Coder Stream<small>macOS</small></span></a>
+                <a href="/convert/"><img src="/assets/icons/coder-convert.png" width="36" height="36" alt="" /><span>Coder Convert<small>macOS</small></span></a>
+              </details>
+            </div>
+          </div>
+        </details>
+        <a href="/downloads/" data-i18n="navDownloads">Downloads</a>
+        <a href="/#contact" data-i18n="navContact">Kontakt</a>
+      </nav>
+      <div class="language-switcher" aria-label="Sprache auswählen" data-i18n-attr="aria-label:languageAria">
+        <button class="language-option active" type="button" data-lang="de" aria-pressed="true">DE</button>
+        <button class="language-option" type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button class="language-option" type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button class="language-option" type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </header>
+
+    <main class="catalog-page comparison" id="top">
+      <header class="catalog-intro">
+        <h1 id="comparison-heading" data-i18n="compareHeading">Funktionen im Vergleich</h1>
+        <p data-i18n="compareIntro">Mit beiden Mac-Apps kannst du Szenen markieren und deinem Team zeigen. Für Live-Aufnahmen, Statistiken und Präsentationen aus mehreren Spielen brauchst du Coder Performance Analytics.</p>
+      </header>
+
+      <div class="catalog-shell">
+        <div class="comparison-tools" hidden>
+          <div class="comparison-filters">
+            <select id="group-filter" aria-label="Gruppe" data-i18n-attr="aria-label:compareGroup" aria-controls="comparison-table">
+              <option value="" data-i18n="compareAll">Alle Gruppen</option>
+            </select>
+            <label>
+              <input type="checkbox" id="differences" aria-controls="comparison-table" />
+              <span data-i18n="compareDiff">Nur Unterschiede</span>
+            </label>
+          </div>
+          <div class="comparison-key" aria-hidden="true">
+            <span class="included"></span><span data-i18n="compareYes">Enthalten</span>
+            <span class="unavailable"></span><span data-i18n="compareNo">Nicht enthalten</span>
+          </div>
+        </div>
+
+        <table id="comparison-table" aria-labelledby="comparison-heading">
+          <thead>
+            <tr>
+              <th scope="col" class="group" data-i18n="compareGroup">Gruppe</th>
+              <th scope="col" class="feature"><span data-i18n="compareFeature">Funktion</span> <span id="feature-count" aria-live="polite">(39)</span></th>
+              <th scope="col">
+                <a href="/light/"><img src="/assets/light/icon.png?v=2" width="38" height="38" alt="" /><span>Coder Light</span></a>
+              </th>
+              <th scope="col">
+                <a href="/performance/"><img src="/assets/icons/coder-macos.png?v=2" width="38" height="38" alt="" /><span>Coder Performance Analytics</span></a>
+              </th>
+            </tr>
+          </thead>
+          <tbody id="group-projects">
+            <tr>
+              <th scope="rowgroup" class="group" rowspan="5">
+                <div>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Zm0 2h18" /></svg>
+                  <span data-i18n="compareGroupProjects">Projekte</span>
+                </div>
+              </th>
+              <th scope="row" data-i18n="compareLocal">Projekte lokal auf dem Mac speichern</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareAngles">Importierte Videoperspektiven pro Projekt</th>
+              <td data-i18n="compareTwo">Bis zu 2</td>
+              <td data-i18n="compareMore">Kein festes Limit</td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareSeason">Projekte nach Saison und Altersklasse filtern</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareTasks">Fehlende Projektangaben und Dateien anzeigen</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareCoaches">Trainer ihren Teams zuordnen</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+          </tbody>
+          <tbody id="group-video">
+            <tr>
+              <th scope="rowgroup" class="group" rowspan="6">
+                <div>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm12 5 6-4v12l-6-4" /></svg>
+                  <span data-i18n="compareGroupVideo">Video &amp; Live</span>
+                </div>
+              </th>
+              <th scope="row" data-i18n="compareImport">Videodateien importieren</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareSync">Video und Spielzeit je Halbzeit synchronisieren</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareLive">Live taggen und Video später hinzufügen</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareCapture">Mit USB-Kamera oder Capture-Gerät aufnehmen</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareStreams">Streams über SRT, RTMP oder RTMPS aufnehmen</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareSources">Live-Quellen gleichzeitig aufnehmen</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td data-i18n="compareThree">Bis zu 3</td>
+            </tr>
+          </tbody>
+          <tbody id="group-tagging">
+            <tr>
+              <th scope="rowgroup" class="group" rowspan="8">
+                <div>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 4a1 1 0 0 1 1-1h8l10 10-9 9L3 12ZM8 7a1 1 0 1 1 0 2 1 1 0 1 1 0-2Z" /></svg>
+                  <span data-i18n="compareGroupTagging">Tagging &amp; Panels</span>
+                </div>
+              </th>
+              <th scope="row" data-i18n="compareCodes">Szenen mit Codes und Labels markieren</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareTimeline">Szenen auf der Timeline bearbeiten</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareFilter">Nach Codes und Labels filtern</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="comparePanels">Eigene Tagging-Panels erstellen und bearbeiten</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareExchange">Panels importieren und exportieren</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareXmlPanel">Aus einer XML-Datei ein Panel erstellen</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareXY">Positionen auf dem Spielfeld erfassen (XY)</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareVoice">Per Sprache taggen (Beta)</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+          </tbody>
+          <tbody id="group-analysis">
+            <tr>
+              <th scope="rowgroup" class="group" rowspan="4">
+                <div>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 3v17h18M8 16v-5m5 5V5m5 11V9" /></svg>
+                  <span data-i18n="compareGroupAnalysis">Auswertung</span>
+                </div>
+              </th>
+              <th scope="row" data-i18n="compareList">Szenen als Tabelle bearbeiten (Lister)</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareStats">Statistiken im eigenen Fenster anzeigen</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareDashboard">Eigene Kennzahlen und Dashboards erstellen</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareHighlights">Szenen im separaten Highlights-Modul sammeln</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+          </tbody>
+          <tbody id="group-present">
+            <tr>
+              <th scope="rowgroup" class="group" rowspan="7">
+                <div>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 4h20M4 4v12h16V4M12 16v3m-4 3 4-3 4 3" /></svg>
+                  <span data-i18n="compareGroupPresent">Präsentation</span>
+                </div>
+              </th>
+              <th scope="row" data-i18n="compareProject">Szenen aus einem Projekt präsentieren</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareSlides">Text- und Bildfolien einfügen</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareDrawing">Standbilder erstellen und darauf zeichnen</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareScreen">Auf einem zweiten Bildschirm präsentieren</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareLayout">Szenenliste neben dem Video anzeigen</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareMulti">Szenen aus mehreren Projekten gemeinsam präsentieren</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareBoards">Eigenständige Clipboards anlegen</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+          </tbody>
+          <tbody id="group-control">
+            <tr>
+              <th scope="rowgroup" class="group" rowspan="3">
+                <div>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 7h3m4 0h11M3 17h11m4 0h3M6 7a2 2 0 1 0 4 0 2 2 0 1 0-4 0m8 10a2 2 0 1 0 4 0 2 2 0 1 0-4 0" /></svg>
+                  <span data-i18n="compareGroupControl">Steuerung</span>
+                </div>
+              </th>
+              <th scope="row" data-i18n="compareKeys">Tastenkürzel anpassen</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareGamepad">Gamepad-Tasten mit Aktionen belegen</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareRemote">Präsentationen über das Netzwerk fernsteuern</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+          </tbody>
+          <tbody id="group-export">
+            <tr>
+              <th scope="rowgroup" class="group" rowspan="6">
+                <div>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7" /></svg>
+                  <span data-i18n="compareGroupExport">Export &amp; Sicherung</span>
+                </div>
+              </th>
+              <th scope="row" data-i18n="compareXml">Szenen als Sportscode-XML importieren und exportieren</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareClips">Einzelne Clips als MP4 exportieren</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="comparePresentation">Präsentationen als Video exportieren</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareScore">Spielstand beim Szenenexport einblenden</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareBackup">Lokale Sicherungskopien erstellen</th>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="compareWebDAV">Exporte und Sicherungen auf einem WebDAV-Server speichern</th>
+              <td><span class="unavailable" data-i18n="compareNo">Nicht enthalten</span></td>
+              <td><span class="included" data-i18n="compareYes">Enthalten</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <section class="project-transfer" aria-labelledby="transfer-title">
+          <h2 id="transfer-title" data-i18n="compareTransfer">Kann ich meine Light-Projekte weiterverwenden?</h2>
+          <p data-i18n="compareTransferText">Ja. Du kannst deine Light-Projekte direkt in Coder Performance Analytics öffnen. Wenn du später wieder in Light arbeiten möchtest, behalte eine Kopie des ursprünglichen Projekts. Projekte mit mehr als zwei Perspektiven, aktivem Live-Tagging oder einer Multi-Präsentation lassen sich in Light nicht öffnen.</p>
+          <div>
+            <a class="home-story-link" href="/light/"><span>Coder Light</span><span aria-hidden="true">→</span></a>
+            <a class="home-story-link" href="/performance/"><span>Coder Performance Analytics</span><span aria-hidden="true">→</span></a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p data-i18n="footerCopyright">© 2026 Markus Marchner</p>
+      <nav aria-label="Rechtliches" data-i18n-attr="aria-label:legalAria">
+        <a href="/impressum.html" data-i18n="footerImprint">Impressum</a>
+        <a href="/datenschutz.html" data-i18n="footerPrivacy">Datenschutz</a>
+        <a href="/terms.html" data-i18n="footerTerms">Nutzungsbedingungen</a>
+        <a href="/cookies.html" data-i18n="footerCookies">Cookies</a>
+      </nav>
+    </footer>
+    <script src="/product-translations.js?v=comparison"></script>
+    <script src="/script.js?v=ecosystem"></script>
+    <script src="/navigation.js?v=ecosystem"></script>
+    <script src="/vergleich/comparison.js"></script>
+  </body>
+</html>

@@ -6,7 +6,7 @@ const header = fs.readFileSync(path.join(root, 'includes/header.html'), 'utf8').
 const footer = fs.readFileSync(path.join(root, 'includes/footer.html'), 'utf8').trim();
 const check = process.argv.includes('--check');
 const pages = [
-  'index.html', 'produkte/index.html', 'downloads/index.html', 'light/index.html',
+  'index.html', 'vergleich/index.html', 'produkte/index.html', 'downloads/index.html', 'light/index.html',
   'performance/index.html', 'tracker/index.html', 'phone/index.html', 'mobile/index.html',
   'watch/index.html', 'view/index.html', 'tv/index.html', 'stream/index.html',
   'convert/index.html', 'keepersync/index.html',

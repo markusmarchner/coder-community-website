@@ -2428,7 +2428,11 @@ h3 {
   text-decoration-color: currentColor;
 }
 
-.home-origin-link {
+.intro-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 28px;
   margin-top: 18px;
 }
 
