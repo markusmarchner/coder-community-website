@@ -95,7 +95,7 @@ const diff = document.querySelector('#differences');
 const allRows = Array.from(table.querySelectorAll('tbody tr'));
 const visibleRows = () => Array.from(table.querySelectorAll('tbody:not([hidden]) tr:not([hidden])'));
 assert.equal(selector.options.length, table.tBodies.length + 1);
-assert.equal(visibleRows().length, 52);
+assert.equal(visibleRows().length, 53);
 const featureRow = key => table.querySelector(`[data-i18n="${key}"]`).closest('tr');
 function checkAvailability(key, light, analytics) {
   const cells = featureRow(key).querySelectorAll('td span');
@@ -105,7 +105,7 @@ function checkAvailability(key, light, analytics) {
   }
 }
 for (const key of ['compareScore', 'compareBackup', 'compareKeys', 'compareGamepad', 'compareMobileXml', 'compareXml',
-  'compareColour', 'compareDrawingTools', 'compareKeying']) {
+  'compareColour', 'compareDrawingTools', 'compareKeying', 'compareView']) {
   checkAvailability(key, 'compareYes', 'compareYes');
 }
 for (const key of ['compareTodos', 'compareHighlights', 'compareControl', 'compareAnalysis',
@@ -125,6 +125,8 @@ for (const key of ['compare3D', 'compareTracking']) {
   assert.ok(link.querySelector('[data-i18n="compareRequiresTracker"]'));
 }
 assert.equal(featureRow('compareControl').parentElement.id, 'group-modules');
+assert.equal(featureRow('compareView').parentElement.id, 'group-projects');
+assert.match(featureRow('compareView').textContent, /Coder View[\s\S]*Spieler und Trainer/);
 assert.equal(featureRow('compareMobileXml').parentElement.id, 'group-export');
 assert.match(featureRow('compareMobileXml').textContent, /XML.*Coder Phone.*Coder Mobile/);
 assert.equal(featureRow('compareAdvancedXml').previousElementSibling, featureRow('compareXml'));

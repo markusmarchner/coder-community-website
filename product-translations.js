@@ -248,10 +248,10 @@ const productCopy = {
   ],
   viewF1: ["Projekte öffnen", "Open projects", "Ouvrir des projets", "Abrir proyectos"],
   viewP1: [
-    "Öffne vorhandene Coder-Projekte oder importiere exportierte Projekt-ZIPs.",
-    "Open existing Coder projects or import exported project ZIP files.",
-    "Ouvre des projets Coder existants ou importe des projets exportés au format ZIP.",
-    "Abre proyectos de Coder existentes o importa proyectos exportados en formato ZIP.",
+    "Öffne Projekte aus Coder Light und Coder Performance Analytics direkt oder importiere sie als ZIP-Datei. Die Oberfläche ist für Spieler und Trainer optimiert.",
+    "Open projects from Coder Light and Coder Performance Analytics directly or import them as ZIP files. The interface is optimised for players and coaches.",
+    "Ouvre directement les projets de Coder Light et de Coder Performance Analytics ou importe-les au format ZIP. L’interface est optimisée pour les joueurs et les entraîneurs.",
+    "Abre directamente proyectos de Coder Light y Coder Performance Analytics o impórtalos como archivos ZIP. La interfaz está optimizada para jugadores y entrenadores.",
   ],
   viewF2: ["Szenen gezielt finden", "Find the scenes you need", "Retrouver les séquences utiles", "Encontrar las jugadas que buscas"],
   viewP2: [
@@ -347,6 +347,13 @@ const productCopy = {
   compareThree: ["Bis zu 3", "Up to 3", "Jusqu’à 3", "Hasta 3"],
   compareGroupProjects: ["Projekte", "Projects", "Projets", "Proyectos"],
   compareLocal: ["Projekte lokal auf dem Mac speichern", "Save projects locally on your Mac", "Enregistrer les projets sur ton Mac", "Guardar proyectos en tu Mac"],
+  compareView: ["Projekte in Coder View öffnen", "Open projects in Coder View", "Ouvrir des projets dans Coder View", "Abrir proyectos en Coder View"],
+  compareViewDetail: [
+    "Die Oberfläche ist für Spieler und Trainer optimiert.",
+    "The interface is optimised for players and coaches.",
+    "L’interface est optimisée pour les joueurs et les entraîneurs.",
+    "La interfaz está optimizada para jugadores y entrenadores.",
+  ],
   compareAngles: ["Importierte Videoperspektiven pro Projekt", "Imported video angles per project", "Angles de vue importés par projet", "Ángulos de vídeo importados por proyecto"],
   compareSeason: ["Projekte nach Saison und Altersklasse filtern", "Filter projects by season and age group", "Filtrer les projets par saison et catégorie d’âge", "Filtrar proyectos por temporada y categoría de edad"],
   compareTasks: ["Fehlende Projektangaben und Dateien anzeigen", "Flag missing project details and files", "Signaler les informations et fichiers manquants", "Avisar si faltan datos o archivos del proyecto"],
