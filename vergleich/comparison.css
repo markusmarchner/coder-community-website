@@ -188,10 +188,9 @@
 .stats-scenes {
   margin: 12px 0 0;
   padding: 10px 12px;
-  border-left: 3px solid #236657;
-  border-radius: 0 8px 8px 0;
-  background: #e8f5f0;
-  color: #23483f;
+  border-radius: var(--radius);
+  background: #f0f0f0;
+  color: #454545;
   font-size: .9rem;
   font-weight: 450;
   letter-spacing: normal;
@@ -202,7 +201,7 @@
 .stats-scenes-title {
   display: block;
   margin-bottom: 3px;
-  color: #176557;
+  color: var(--ink);
   font-weight: 700;
 }
 
