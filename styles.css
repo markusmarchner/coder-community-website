@@ -2081,6 +2081,16 @@ h3 {
 .light-feature h3 { font-size: clamp(1.7rem, 2.4vw, 2.5rem); line-height: 1.15; }
 .light-feature:nth-of-type(even) { direction: rtl; }
 .light-feature > * { direction: ltr; }
+.light-exchange { grid-template-columns: 1fr 1fr; scroll-margin-top: 110px; }
+.light-exchange h3 { margin-top: 0; }
+.light-exchange h3, .light-exchange p { text-wrap: balance; }
+.light-exchange p:last-child { margin-bottom: 0; }
+.light-share-apps { padding: 0 clamp(16px, 2.5vw, 36px); border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.light-share-apps a { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: clamp(12px, 1.5vw, 24px); padding: 24px 0; font-size: 1.1rem; font-weight: 650; }
+.light-share-apps a + a { border-top: 1px solid var(--line); }
+.light-share-apps a:hover { color: var(--muted); }
+.light-share-apps img { width: clamp(44px, 5vw, 64px); border: 0; box-shadow: none; }
+.light-share-apps small { display: block; color: var(--muted); font-weight: 400; }
 .light-next { background: var(--surface-soft); }
 .light-next > p { max-width: 780px; }
 .light-privacy { display: inline-block; margin-top: 24px; text-decoration: underline; color: var(--muted); }
@@ -2095,13 +2105,8 @@ h3 {
 .light-video-placeholder h2 { margin: 0; font-size: clamp(1.4rem, 2.4vw, 2.5rem); }
 .light-video-placeholder p:last-child { color: #d0d3d1; margin-bottom: 0; }
 .light-video-play { display: grid; place-items: center; width: 68px; height: 48px; padding-left: 3px; background: #e52d27; border-radius: 13px; font-size: 25px; }
-.light-tagging-preview { position: relative; }
-.light-tagging-preview .light-stadium-overlay { position: absolute; left: 15.546875%; top: 10.25%; width: 58.359375%; height: 52.5%; object-fit: cover; border: 0; border-radius: 0; box-shadow: none; }
 .light-ai-caption { margin-top: 16px; text-align: center; color: var(--muted); font-size: .85rem; }
 @media (max-width: 520px) { .light-video-placeholder { aspect-ratio: auto; min-height: 250px; } }
-
-.light-highlights-preview { position: relative; }
-.light-highlights-preview .light-stadium-overlay { position: absolute; left: 43.28125%; top: 33.5%; width: 55.46875%; height: 49.875%; object-fit: cover; border: 0; border-radius: 0; box-shadow: none; }
 
 /* CoderTV follows the shared product-page layout. */
 .tv-hero { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); }

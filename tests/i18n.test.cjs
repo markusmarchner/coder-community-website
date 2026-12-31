@@ -57,6 +57,22 @@ for (const page of pages) {
         assert.equal(document.title, dict[document.body.dataset.pageTitleKey]);
         assert.equal(document.querySelector('meta[name="description"]').content, dict[document.body.dataset.metaDescriptionKey]);
       }
+      if (page === 'index.html' || page === 'light/index.html') {
+        const claims = document.querySelectorAll('[data-i18n="homeLightIntro"], [data-i18n="homeStoryLight"], main.light-page');
+        for (const claim of claims) {
+          assert.doesNotMatch(claim.textContent, /highlights?|temps forts|mejores momentos|destacados/i);
+        }
+      }
+      if (page === 'light/index.html') {
+        assert.doesNotMatch(dict.lightMetaDescription, /highlights?/i);
+        assert.deepEqual([...document.querySelectorAll('#light-tour .light-feature h3')].map(h => h.dataset.i18n),
+          ['lightTagTitle', 'lightPresentationTitle', 'lightShareTitle']);
+        assert.match(dict.lightShareText, /Coder Performance Analytics.*Coder View/);
+        assert.match(dict.lightShareXML, /XML/);
+        assert.match(dict.lightShareXML, /Sportscode/);
+        assert.deepEqual([...document.querySelectorAll('#light-share a')].map(a => a.pathname), ['/performance/', '/view/']);
+        assert.equal(document.querySelector('img[src*="highlights"]'), null);
+      }
       cases++;
     }
     dom.window.close();
@@ -80,6 +96,8 @@ const allRows = Array.from(table.querySelectorAll('tbody tr'));
 const visibleRows = () => Array.from(table.querySelectorAll('tbody:not([hidden]) tr:not([hidden])'));
 assert.equal(selector.options.length, table.tBodies.length + 1);
 assert.equal(visibleRows().length, 39);
+const highlights = table.querySelector('[data-i18n="compareHighlights"]').closest('tr');
+assert.deepEqual([...highlights.querySelectorAll('td span')].map(cell => cell.dataset.i18n), ['compareNo', 'compareYes']);
 diff.click();
 assert.equal(visibleRows().length, 21);
 for (const row of allRows) {

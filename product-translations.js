@@ -17,10 +17,10 @@ const productCopy = {
   ],
   homeHeading: ["Videoanalyse für deinen Sport.", "Video analysis for your sport.", "L’analyse vidéo pour ton sport.", "Análisis de vídeo para tu deporte."],
   homeLightIntro: [
-    "Szenen markieren, Highlights sammeln und deine Analyse präsentieren. Für Coder-Projekte mit bis zu zwei Videoperspektiven auf dem Mac.",
-    "Tag scenes, collect highlights and present your analysis. For Coder projects with up to two video angles on Mac.",
-    "Code tes séquences, rassemble tes temps forts et présente ton analyse. Pour les projets Coder avec deux angles vidéo maximum sur Mac.",
-    "Etiqueta jugadas, reúne los mejores momentos y presenta tu análisis. Para proyectos de Coder de hasta dos perspectivas de vídeo en Mac.",
+    "Markiere Spielszenen aus bis zu zwei Videoperspektiven auf dem Mac, präsentiere sie deinem Team und teile deine Projekte.",
+    "Tag plays from up to two camera angles on your Mac, present them to your team and share your projects.",
+    "Sur Mac, code tes actions sous deux angles de vue maximum, présente-les à ton équipe et partage tes projets.",
+    "Etiqueta jugadas desde hasta dos ángulos de cámara en tu Mac, muéstraselas a tu equipo y comparte tus proyectos.",
   ],
   homeProIntro: [
     "Verbinde Live-Tagging, Videoanalyse, Annotation und Präsentation mit spezialisierten Apps für jede Etappe.",
@@ -129,10 +129,10 @@ const productCopy = {
   homeStoryDemosLink: ["Coder auf YouTube ansehen", "Watch Coder on YouTube", "Voir Coder sur YouTube", "Ver Coder en YouTube"],
   homeStoryLightTitle: ["Warum es Coder Light gibt", "Why we made Coder Light", "Pourquoi nous avons créé Coder Light", "Por qué creamos Coder Light"],
   homeStoryLight: [
-    "Bei Hospitationen fragten uns Trainer aus kleineren Vereinen immer wieder, ob es auch eine einfache und bezahlbare Version gibt. Aus diesen Gesprächen ist Coder Light entstanden. Auf dem Mac kannst du damit Spielszenen markieren, Highlights sammeln und deine nächste Einzel- oder Teambesprechung vorbereiten.",
-    "When coaches from smaller clubs visited the academy, they kept asking if there was a simple, affordable version. Those conversations led to Coder Light. On your Mac, it lets you tag match clips, collect highlights and prepare your next one-to-one or team review.",
-    "Lors de visites au centre de formation, des entraîneurs de petits clubs nous demandaient régulièrement s’il existait une version simple et abordable. Coder Light est né de ces échanges. Sur Mac, tu peux coder les actions, rassembler les temps forts et préparer ton prochain débriefing individuel ou collectif.",
-    "Cuando entrenadores de clubes más pequeños visitaban la academia, solían preguntarnos si había una versión sencilla y asequible. De esas conversaciones nació Coder Light. En Mac puedes etiquetar jugadas, reunir los mejores momentos y preparar tu próxima charla individual o de equipo.",
+    "Bei Hospitationen fragten uns Trainer aus kleineren Vereinen immer wieder, ob es auch eine einfache und bezahlbare Version gibt. Aus diesen Gesprächen ist Coder Light entstanden. Auf dem Mac kannst du damit Spielszenen markieren und deine nächste Einzel- oder Teambesprechung vorbereiten.",
+    "When coaches from smaller clubs visited the academy, they kept asking if there was a simple, affordable version. Those conversations led to Coder Light. On your Mac, it lets you tag match clips and prepare your next one-to-one or team review.",
+    "Lors de visites au centre de formation, des entraîneurs de petits clubs nous demandaient régulièrement s’il existait une version simple et abordable. Coder Light est né de ces échanges. Sur Mac, tu peux coder les actions et préparer ton prochain débriefing individuel ou collectif.",
+    "Cuando entrenadores de clubes más pequeños visitaban la academia, solían preguntarnos si había una versión sencilla y asequible. De esas conversaciones nació Coder Light. En Mac puedes etiquetar jugadas y preparar tu próxima charla individual o de equipo.",
   ],
 
   catalogPageTitle: ["Produktökosystem | Coder", "Product ecosystem | Coder", "Écosystème produit | Coder", "Ecosistema de productos | Coder"],
